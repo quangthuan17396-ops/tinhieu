@@ -5,7 +5,7 @@
   "vnindex": 1660.1,
   "thay_doi": -0.71,
   "trang_thai": "Xấu",
-  "ghi_chu": "⛔ HẠN CHẾ MUA – vẫn báo điểm mua, thăm dò tổng ≤20%  (thanh khoản 57% TB năm, độ rộng 10 phiên -9, VN-Index 6 tháng -10,6%, dưới MA20)\n🔔 VÀO VÙNG HẠN CHẾ MUA: thanh khoản thấp + độ rộng xấu – vẫn báo điểm mua nhưng chỉ THĂM DÒ, tổng ≤20%\n📦 Hàng về (mua 10/12): ORS +0,0% yếu, nên bán · CSV -0,3% yếu, nên bán · CTR +1,0% giữ · DRI -1,9% BÁN · VTP -3,3% BÁN · VIC -0,1% yếu, nên bán\n⚠️ T+2: 3/5 lệnh gần nhất lỗ khi hàng về – thêm lỗ là tạm ngưng mua\n💪 Khỏe hơn thị trường (23 mã, theo dõi chờ FTD): BFC, MSB, NTP, AAS, VPL, VPI, TLG, BAF, NAF, VIC …",
+  "ghi_chu": "⛔ HẠN CHẾ MUA – vẫn báo điểm mua, thăm dò tổng ≤20%  (thanh khoản 57% TB năm, độ rộng 10 phiên -9, VN-Index 6 tháng -10,6%, dưới MA20)\n📦 Hàng về (mua 10/12): ORS +0,0% yếu, nên bán · CSV -0,3% yếu, nên bán · CTR +1,0% giữ · DRI -1,9% BÁN · VTP -3,3% BÁN · VIC -0,1% yếu, nên bán\n⚠️ T+2: 3/5 lệnh gần nhất lỗ khi hàng về – thêm lỗ là tạm ngưng mua\n💪 Khỏe hơn thị trường (23 mã, theo dõi chờ FTD): BFC, MSB, NTP, AAS, VPL, VPI, TLG, BAF, NAF, VIC …",
   "che_do": {
    "yeu": true,
    "r120": -10.6,
@@ -99,7 +99,7 @@
    ]
   },
   "hang_ve": "📦 HÀNG VỀ HÔM NAY – các mã báo MUA phiên 10/12 (nếu anh đã mua):\n• ➖ ORS mua 14,25 → hôm qua 14,30 (+0,0%): HÒA VỐN – hàng về không lên được là yếu → lệnh T+ thì bán, hoặc đặt cắt lỗ ngay dưới đáy phiên mua\n• ➖ CSV mua 21,10 → hôm qua 21,10 (-0,3%): HÒA VỐN – hàng về không lên được là yếu → lệnh T+ thì bán, hoặc đặt cắt lỗ ngay dưới đáy phiên mua\n• ✅ CTR mua 59,40 → hôm qua 60,20 (+1,0%): lãi → giữ, dời cắt lỗ về giá vốn, bán khi gãy EMA9/MA20\n• ❌ DRI mua 13,30 → hôm qua 13,10 (-1,9%): LỖ khi hàng về → theo kế hoạch T+: BÁN khi hàng về, KHÔNG chờ hồi, không viện cớ thanh khoản thấp\n• ❌ VTP mua 43,80 → hôm qua 42,50 (-3,3%): LỖ khi hàng về → theo kế hoạch T+: BÁN khi hàng về, KHÔNG chờ hồi, không viện cớ thanh khoản thấp\n• ➖ VIC mua 247,00 → hôm qua 247,50 (-0,1%): HÒA VỐN – hàng về không lên được là yếu → lệnh T+ thì bán, hoặc đặt cắt lỗ ngay dưới đáy phiên mua\n  (Kỷ luật anh tự đặt 21/11: lệnh T+ mà hàng về yếu là bán liền – cầm thêm chỉ vì hy vọng là lúc lỗ nhỏ thành lỗ to.)",
-  "ghi_chu_day_du": "📦 HÀNG VỀ HÔM NAY – các mã báo MUA phiên 10/12 (nếu anh đã mua):\n• ➖ ORS mua 14,25 → hôm qua 14,30 (+0,0%): HÒA VỐN – hàng về không lên được là yếu → lệnh T+ thì bán, hoặc đặt cắt lỗ ngay dưới đáy phiên mua\n• ➖ CSV mua 21,10 → hôm qua 21,10 (-0,3%): HÒA VỐN – hàng về không lên được là yếu → lệnh T+ thì bán, hoặc đặt cắt lỗ ngay dưới đáy phiên mua\n• ✅ CTR mua 59,40 → hôm qua 60,20 (+1,0%): lãi → giữ, dời cắt lỗ về giá vốn, bán khi gãy EMA9/MA20\n• ❌ DRI mua 13,30 → hôm qua 13,10 (-1,9%): LỖ khi hàng về → theo kế hoạch T+: BÁN khi hàng về, KHÔNG chờ hồi, không viện cớ thanh khoản thấp\n• ❌ VTP mua 43,80 → hôm qua 42,50 (-3,3%): LỖ khi hàng về → theo kế hoạch T+: BÁN khi hàng về, KHÔNG chờ hồi, không viện cớ thanh khoản thấp\n• ➖ VIC mua 247,00 → hôm qua 247,50 (-0,1%): HÒA VỐN – hàng về không lên được là yếu → lệnh T+ thì bán, hoặc đặt cắt lỗ ngay dưới đáy phiên mua\n  (Kỷ luật anh tự đặt 21/11: lệnh T+ mà hàng về yếu là bán liền – cầm thêm chỉ vì hy vọng là lúc lỗ nhỏ thành lỗ to.)\n⛔ HẠN CHẾ MUA (thanh khoản 57% TB năm · độ rộng 10 phiên -9 (mã giảm > mã tăng) · VN-Index 6 tháng -10.6%, dưới MA20). Vẫn báo điểm mua – chỉ MUA THĂM DÒ, tổng tối đa 20% tài khoản, cắt lỗ đúng mức.\nVN-Index dưới MA20: HẠN CHẾ MUA. Chỉ báo mã khỏe (Leading, tạo đáy đi lên, radar), tỷ trọng 0.5 lần bình thường\n🌗 CHẾ ĐỘ THỊ TRƯỜNG YẾU (VN-Index 6 tháng -10.6%, thanh khoản 57% TB năm): ưu tiên mua ở HỖ TRỢ + vol cạn 🛟, CHỐT khi lãi +10% (riêng ⚡ vẫn giữ theo EMA9/MA20)\n🔔 VÀO VÙNG HẠN CHẾ MUA: thanh khoản thấp + độ rộng xấu – vẫn báo điểm mua nhưng chỉ THĂM DÒ, tổng ≤20%\n📦 T+2 5 tín hiệu gần nhất: 2 lãi / 3 lỗ (NAF -0,5% · ANV -3,3% · GVR -0,4% · CTR +1,0% · PC1 +1,1%)\n🛡️ LEADER CHỐNG CHỊU (23 mã) – VN-Index chỉnh -15,5% từ đỉnh 18/05, các mã chỉ giảm ≤2,5 lần thị trường, cách đỉnh ≤15%, trên MA50 (theo dõi, ưu tiên mua khi có 🔔 FTD): BFC (sát đỉnh, giảm 2,1x), MSB (sát đỉnh, giảm 2,1x), NTP (cách đỉnh -1%, giảm 1,0x), AAS (cách đỉnh -2%, giảm 2,3x), VPL (cách đỉnh -2%, giảm 1,9x), VPI (cách đỉnh -2%, giảm 1,5x), TLG (cách đỉnh -2%, giảm 1,3x), BAF (cách đỉnh -3%, giảm 0,9x), NAF (cách đỉnh -3%, giảm 1,0x), VIC (cách đỉnh -3%, giảm 1,6x), FRT (cách đỉnh -4%, giảm 2,2x), SAB (cách đỉnh -6%, giảm 0,7x), CLI (cách đỉnh -7%, giảm 1,7x), IDC (cách đỉnh -7%, giảm 1,5x), VJC (cách đỉnh -8%, giảm 0,9x) … +8"
+  "ghi_chu_day_du": "📦 HÀNG VỀ HÔM NAY – các mã báo MUA phiên 10/12 (nếu anh đã mua):\n• ➖ ORS mua 14,25 → hôm qua 14,30 (+0,0%): HÒA VỐN – hàng về không lên được là yếu → lệnh T+ thì bán, hoặc đặt cắt lỗ ngay dưới đáy phiên mua\n• ➖ CSV mua 21,10 → hôm qua 21,10 (-0,3%): HÒA VỐN – hàng về không lên được là yếu → lệnh T+ thì bán, hoặc đặt cắt lỗ ngay dưới đáy phiên mua\n• ✅ CTR mua 59,40 → hôm qua 60,20 (+1,0%): lãi → giữ, dời cắt lỗ về giá vốn, bán khi gãy EMA9/MA20\n• ❌ DRI mua 13,30 → hôm qua 13,10 (-1,9%): LỖ khi hàng về → theo kế hoạch T+: BÁN khi hàng về, KHÔNG chờ hồi, không viện cớ thanh khoản thấp\n• ❌ VTP mua 43,80 → hôm qua 42,50 (-3,3%): LỖ khi hàng về → theo kế hoạch T+: BÁN khi hàng về, KHÔNG chờ hồi, không viện cớ thanh khoản thấp\n• ➖ VIC mua 247,00 → hôm qua 247,50 (-0,1%): HÒA VỐN – hàng về không lên được là yếu → lệnh T+ thì bán, hoặc đặt cắt lỗ ngay dưới đáy phiên mua\n  (Kỷ luật anh tự đặt 21/11: lệnh T+ mà hàng về yếu là bán liền – cầm thêm chỉ vì hy vọng là lúc lỗ nhỏ thành lỗ to.)\n⛔ HẠN CHẾ MUA (thanh khoản 57% TB năm · độ rộng 10 phiên -9 (mã giảm > mã tăng) · VN-Index 6 tháng -10.6%, dưới MA20). Vẫn báo điểm mua – chỉ MUA THĂM DÒ, tổng tối đa 20% tài khoản, cắt lỗ đúng mức.\nVN-Index dưới MA20: HẠN CHẾ MUA. Chỉ báo mã khỏe (Leading, tạo đáy đi lên, radar), tỷ trọng 0.5 lần bình thường\n🌗 CHẾ ĐỘ THỊ TRƯỜNG YẾU (VN-Index 6 tháng -10.6%, thanh khoản 57% TB năm): ưu tiên mua ở HỖ TRỢ + vol cạn 🛟, CHỐT khi lãi +10% (riêng ⚡ vẫn giữ theo EMA9/MA20)\n📦 T+2 5 tín hiệu gần nhất: 2 lãi / 3 lỗ (NAF -0,5% · ANV -3,3% · GVR -0,4% · CTR +1,0% · PC1 +1,1%)\n🛡️ LEADER CHỐNG CHỊU (23 mã) – VN-Index chỉnh -15,5% từ đỉnh 18/05, các mã chỉ giảm ≤2,5 lần thị trường, cách đỉnh ≤15%, trên MA50 (theo dõi, ưu tiên mua khi có 🔔 FTD): BFC (sát đỉnh, giảm 2,1x), MSB (sát đỉnh, giảm 2,1x), NTP (cách đỉnh -1%, giảm 1,0x), AAS (cách đỉnh -2%, giảm 2,3x), VPL (cách đỉnh -2%, giảm 1,9x), VPI (cách đỉnh -2%, giảm 1,5x), TLG (cách đỉnh -2%, giảm 1,3x), BAF (cách đỉnh -3%, giảm 0,9x), NAF (cách đỉnh -3%, giảm 1,0x), VIC (cách đỉnh -3%, giảm 1,6x), FRT (cách đỉnh -4%, giảm 2,2x), SAB (cách đỉnh -6%, giảm 0,7x), CLI (cách đỉnh -7%, giảm 1,7x), IDC (cách đỉnh -7%, giảm 1,5x), VJC (cách đỉnh -8%, giảm 0,9x) … +8"
  },
  "cho_kich_hoat": [
   {
@@ -13085,30 +13085,30 @@
   {
    "ma": "ACB",
    "cham": [
-    3,
+    1,
     1
    ],
-   "n": 60,
-   "doc": -13,
-   "dinh": 19.95,
-   "day": 18.2,
-   "giua": 19.06,
-   "vi_tri": 0.95,
+   "n": 32,
+   "doc": -11,
+   "dinh": 19.14,
+   "day": 18.08,
+   "giua": 18.6,
+   "vi_tri": 1.62,
    "cham_day": false,
-   "thoat": false,
+   "thoat": true,
    "gia": 19.9,
    "kl_tb20": 6718310.0,
    "nho": {
     "cham": [
      3,
-     2
+     3
     ],
     "n": 102,
     "doc": -14,
     "dinh": 20.43,
-    "day": 18.66,
-    "giua": 19.53,
-    "vi_tri": 0.69,
+    "day": 18.82,
+    "giua": 19.61,
+    "vi_tri": 0.66,
     "cham_day": false,
     "thoat": false
    }
@@ -13117,88 +13117,60 @@
    "ma": "ACV",
    "cham": [
     2,
-    2
+    1
    ],
-   "n": 120,
-   "doc": -10,
-   "dinh": 40.88,
-   "day": 34.11,
-   "giua": 37.34,
-   "vi_tri": 0.15,
+   "n": 36,
+   "doc": -27,
+   "dinh": 32.26,
+   "day": 29.88,
+   "giua": 31.05,
+   "vi_tri": 1.99,
    "cham_day": false,
-   "thoat": false,
+   "thoat": true,
    "gia": 35.1,
    "kl_tb20": 472885.0,
    "nho": {
     "cham": [
      2,
-     2
+     3
     ],
-    "n": 225,
-    "doc": -40,
-    "dinh": 38.57,
-    "day": 28.07,
-    "giua": 32.9,
-    "vi_tri": 0.7,
+    "n": 200,
+    "doc": -29,
+    "dinh": 39.45,
+    "day": 31.36,
+    "giua": 35.17,
+    "vi_tri": 0.48,
     "cham_day": false,
     "thoat": false
-   },
-   "ngan": {
-    "cham": [
-     2,
-     1
-    ],
-    "n": 36,
-    "doc": -27,
-    "dinh": 32.26,
-    "day": 29.88,
-    "giua": 31.05,
-    "vi_tri": 1.99,
-    "cham_day": false,
-    "thoat": true
    }
   },
   {
    "ma": "BCM",
    "cham": [
-    3,
-    4
+    2,
+    2
    ],
-   "n": 83,
-   "doc": -23,
-   "dinh": 36.33,
-   "day": 31.41,
-   "giua": 33.78,
-   "vi_tri": 0.07,
-   "cham_day": true,
+   "n": 34,
+   "doc": -22,
+   "dinh": 33.22,
+   "day": 29.64,
+   "giua": 31.38,
+   "vi_tri": 0.57,
+   "cham_day": false,
    "thoat": false,
    "gia": 31.85,
    "kl_tb20": 380680.0,
    "nho": {
     "cham": [
-     5,
-     1
+     3,
+     3
     ],
-    "n": 222,
-    "doc": -56,
-    "dinh": 35.82,
-    "day": 23.75,
-    "giua": 29.17,
-    "vi_tri": 0.7,
-    "cham_day": false,
-    "thoat": false
-   },
-   "ngan": {
-    "cham": [
-     2,
-     2
-    ],
-    "n": 34,
-    "doc": -22,
-    "dinh": 33.22,
-    "day": 29.64,
-    "giua": 31.38,
-    "vi_tri": 0.57,
+    "n": 199,
+    "doc": -43,
+    "dinh": 38.47,
+    "day": 29.46,
+    "giua": 33.67,
+    "vi_tri": 0.28,
     "cham_day": false,
     "thoat": false
    }
@@ -13207,29 +13179,29 @@
    "ma": "BID",
    "cham": [
     3,
-    3
+    2
    ],
-   "n": 60,
-   "doc": -20,
-   "dinh": 25.53,
-   "day": 23.57,
-   "giua": 24.53,
-   "vi_tri": 0.44,
+   "n": 31,
+   "doc": -17,
+   "dinh": 24.61,
+   "day": 23.0,
+   "giua": 23.79,
+   "vi_tri": 0.85,
    "cham_day": false,
    "thoat": false,
    "gia": 24.5,
    "kl_tb20": 3860670.0,
    "nho": {
     "cham": [
-     4,
+     3,
      1
     ],
     "n": 220,
     "doc": -38,
     "dinh": 27.62,
-    "day": 20.14,
-    "giua": 23.58,
-    "vi_tri": 0.61,
+    "day": 20.48,
+    "giua": 23.78,
+    "vi_tri": 0.59,
     "cham_day": false,
     "thoat": false
    }
@@ -13243,71 +13215,43 @@
    "n": 90,
    "doc": -10,
    "dinh": 131.57,
-   "day": 122.35,
-   "giua": 126.88,
-   "vi_tri": 0.68,
+   "day": 123.25,
+   "giua": 127.34,
+   "vi_tri": 0.65,
    "cham_day": false,
    "thoat": false,
    "gia": 128.7,
-   "kl_tb20": 58525.0,
-   "nho": {
-    "cham": [
-     3,
-     1
-    ],
-    "n": 243,
-    "doc": -23,
-    "dinh": 133.23,
-    "day": 90.06,
-    "giua": 109.54,
-    "vi_tri": 0.91,
-    "cham_day": false,
-    "thoat": false
-   }
+   "kl_tb20": 58525.0
   },
   {
    "ma": "BSI",
    "cham": [
-    2,
-    1
+    3,
+    2
    ],
    "n": 112,
    "doc": -29,
    "dinh": 26.68,
-   "day": 19.15,
-   "giua": 22.61,
-   "vi_tri": 0.92,
+   "day": 20.53,
+   "giua": 23.4,
+   "vi_tri": 0.9,
    "cham_day": false,
    "thoat": false,
    "gia": 26.1,
-   "kl_tb20": 542965.0,
-   "nho": {
-    "cham": [
-     3,
-     2
-    ],
-    "n": 296,
-    "doc": -28,
-    "dinh": 31.5,
-    "day": 22.25,
-    "giua": 26.48,
-    "vi_tri": 0.46,
-    "cham_day": false,
-    "thoat": false
-   }
+   "kl_tb20": 542965.0
   },
   {
    "ma": "BSR",
    "cham": [
-    2,
-    1
+    3,
+    2
    ],
-   "n": 53,
-   "doc": -31,
-   "dinh": 23.02,
-   "day": 20.67,
-   "giua": 21.81,
-   "vi_tri": 0.39,
+   "n": 45,
+   "doc": -29,
+   "dinh": 22.86,
+   "day": 20.52,
+   "giua": 21.66,
+   "vi_tri": 0.45,
    "cham_day": false,
    "thoat": false,
    "gia": 21.7,
@@ -13316,15 +13260,15 @@
   {
    "ma": "BVB",
    "cham": [
-    3,
-    2
+    2,
+    1
    ],
-   "n": 85,
-   "doc": -20,
-   "dinh": 9.93,
-   "day": 8.97,
-   "giua": 9.44,
-   "vi_tri": 1.42,
+   "n": 59,
+   "doc": -16,
+   "dinh": 9.86,
+   "day": 8.87,
+   "giua": 9.35,
+   "vi_tri": 1.47,
    "cham_day": false,
    "thoat": true,
    "gia": 10.4,
@@ -13337,54 +13281,40 @@
     "n": 211,
     "doc": -15,
     "dinh": 12.57,
-    "day": 9.31,
-    "giua": 10.82,
-    "vi_tri": 0.37,
+    "day": 9.33,
+    "giua": 10.83,
+    "vi_tri": 0.36,
     "cham_day": false,
     "thoat": false
-   },
-   "ngan": {
-    "cham": [
-     2,
-     1
-    ],
-    "n": 59,
-    "doc": -16,
-    "dinh": 9.86,
-    "day": 8.82,
-    "giua": 9.33,
-    "vi_tri": 1.45,
-    "cham_day": false,
-    "thoat": true
    }
   },
   {
    "ma": "BVH",
    "cham": [
-    2,
-    2
+    3,
+    3
    ],
-   "n": 175,
-   "doc": -28,
-   "dinh": 64.06,
-   "day": 46.06,
-   "giua": 54.32,
-   "vi_tri": 0.53,
+   "n": 45,
+   "doc": -31,
+   "dinh": 54.07,
+   "day": 49.3,
+   "giua": 51.63,
+   "vi_tri": 1.09,
    "cham_day": false,
-   "thoat": false,
+   "thoat": true,
    "gia": 55.0,
    "kl_tb20": 578805.0,
-   "ngan": {
+   "nho": {
     "cham": [
-     3,
-     1
+     2,
+     2
     ],
-    "n": 47,
-    "doc": -31,
-    "dinh": 54.75,
-    "day": 49.08,
-    "giua": 51.84,
-    "vi_tri": 0.97,
+    "n": 175,
+    "doc": -28,
+    "dinh": 64.06,
+    "day": 47.59,
+    "giua": 55.22,
+    "vi_tri": 0.48,
     "cham_day": false,
     "thoat": false
    }
@@ -13398,9 +13328,9 @@
    "n": 60,
    "doc": -13,
    "dinh": 24.84,
-   "day": 21.61,
-   "giua": 23.17,
-   "vi_tri": 0.65,
+   "day": 21.98,
+   "giua": 23.37,
+   "vi_tri": 0.6,
    "cham_day": false,
    "thoat": false,
    "gia": 23.7,
@@ -13415,27 +13345,13 @@
    "n": 74,
    "doc": -11,
    "dinh": 12.22,
-   "day": 8.95,
-   "giua": 10.46,
-   "vi_tri": 0.51,
+   "day": 9.08,
+   "giua": 10.54,
+   "vi_tri": 0.48,
    "cham_day": false,
    "thoat": false,
    "gia": 10.5,
-   "kl_tb20": 6285135.0,
-   "nho": {
-    "cham": [
-     4,
-     1
-    ],
-    "n": 145,
-    "doc": -32,
-    "dinh": 11.89,
-    "day": 7.78,
-    "giua": 9.62,
-    "vi_tri": 0.7,
-    "cham_day": false,
-    "thoat": false
-   }
+   "kl_tb20": 6285135.0
   },
   {
    "ma": "CII",
@@ -13446,9 +13362,9 @@
    "n": 76,
    "doc": -11,
    "dinh": 13.59,
-   "day": 10.57,
-   "giua": 11.99,
-   "vi_tri": 0.5,
+   "day": 11.03,
+   "giua": 12.24,
+   "vi_tri": 0.4,
    "cham_day": false,
    "thoat": false,
    "gia": 12.0,
@@ -13458,12 +13374,12 @@
      4,
      2
     ],
-    "n": 167,
-    "doc": -33,
-    "dinh": 13.98,
-    "day": 9.69,
-    "giua": 11.64,
-    "vi_tri": 0.58,
+    "n": 150,
+    "doc": -34,
+    "dinh": 13.35,
+    "day": 9.92,
+    "giua": 11.51,
+    "vi_tri": 0.63,
     "cham_day": false,
     "thoat": false
    }
@@ -13477,9 +13393,9 @@
    "n": 90,
    "doc": -18,
    "dinh": 20.97,
-   "day": 15.26,
-   "giua": 17.89,
-   "vi_tri": 1.18,
+   "day": 16.29,
+   "giua": 18.48,
+   "vi_tri": 1.23,
    "cham_day": false,
    "thoat": true,
    "gia": 22.25,
@@ -13494,8 +13410,8 @@
    "n": 111,
    "doc": -12,
    "dinh": 30.18,
-   "day": 25.41,
-   "giua": 27.69,
+   "day": 25.5,
+   "giua": 27.74,
    "vi_tri": 0.84,
    "cham_day": false,
    "thoat": false,
@@ -13509,9 +13425,9 @@
     "n": 228,
     "doc": -30,
     "dinh": 30.07,
-    "day": 23.72,
-    "giua": 26.71,
-    "vi_tri": 0.9,
+    "day": 24.24,
+    "giua": 27.0,
+    "vi_tri": 0.89,
     "cham_day": false,
     "thoat": false
    }
@@ -13519,108 +13435,77 @@
   {
    "ma": "CTR",
    "cham": [
-    3,
-    1
+    1,
+    2
    ],
-   "n": 80,
-   "doc": -18,
-   "dinh": 64.63,
-   "day": 53.75,
-   "giua": 58.94,
-   "vi_tri": 0.6,
+   "n": 36,
+   "doc": -22,
+   "dinh": 55.38,
+   "day": 50.95,
+   "giua": 53.12,
+   "vi_tri": 1.92,
    "cham_day": false,
-   "thoat": false,
+   "thoat": true,
    "gia": 60.2,
    "kl_tb20": 334890.0,
    "nho": {
     "cham": [
      4,
-     2
-    ],
-    "n": 225,
-    "doc": -30,
-    "dinh": 68.99,
-    "day": 49.32,
-    "giua": 58.33,
-    "vi_tri": 0.59,
-    "cham_day": false,
-    "thoat": false
-   },
-   "ngan": {
-    "cham": [
-     3,
      1
     ],
-    "n": 56,
-    "doc": -17,
-    "dinh": 62.82,
-    "day": 53.12,
-    "giua": 57.76,
-    "vi_tri": 0.73,
+    "n": 200,
+    "doc": -13,
+    "dinh": 74.72,
+    "day": 55.53,
+    "giua": 64.42,
+    "vi_tri": 0.27,
     "cham_day": false,
     "thoat": false
    }
   },
   {
-   "ma": "CTS",
+   "ma": "DCM",
    "cham": [
     2,
     1
    ],
-   "n": 109,
-   "doc": -19,
-   "dinh": 23.74,
-   "day": 16.18,
-   "giua": 19.6,
-   "vi_tri": 0.67,
+   "n": 35,
+   "doc": -21,
+   "dinh": 28.21,
+   "day": 26.42,
+   "giua": 27.3,
+   "vi_tri": 1.16,
    "cham_day": false,
-   "thoat": false,
-   "gia": 21.0,
-   "kl_tb20": 2226065.0
-  },
-  {
-   "ma": "DCM",
-   "cham": [
-    3,
-    1
-   ],
-   "n": 146,
-   "doc": -26,
-   "dinh": 31.75,
-   "day": 23.19,
-   "giua": 27.13,
-   "vi_tri": 0.67,
-   "cham_day": false,
-   "thoat": false,
+   "thoat": true,
    "gia": 28.7,
    "kl_tb20": 1234145.0,
-   "ngan": {
+   "nho": {
     "cham": [
-     2,
-     1
+     4,
+     2
     ],
-    "n": 35,
-    "doc": -21,
-    "dinh": 28.21,
-    "day": 25.69,
-    "giua": 26.92,
-    "vi_tri": 1.11,
+    "n": 193,
+    "doc": -37,
+    "dinh": 31.28,
+    "day": 24.65,
+    "giua": 27.77,
+    "vi_tri": 0.63,
     "cham_day": false,
-    "thoat": true
+    "thoat": false
    }
   },
   {
    "ma": "DGC",
    "cham": [
     3,
-    1
+    3
    ],
    "n": 120,
    "doc": -21,
    "dinh": 34.81,
-   "day": 24.74,
-   "giua": 29.34,
-   "vi_tri": 0.93,
+   "day": 28.87,
+   "giua": 31.7,
+   "vi_tri": 0.88,
    "cham_day": false,
    "thoat": false,
    "gia": 34.1,
@@ -13632,16 +13517,30 @@
     2,
     1
    ],
-   "n": 48,
-   "doc": -25,
-   "dinh": 36.53,
-   "day": 31.94,
-   "giua": 34.16,
+   "n": 45,
+   "doc": -24,
+   "dinh": 36.59,
+   "day": 32.42,
+   "giua": 34.44,
    "vi_tri": 1.09,
    "cham_day": false,
    "thoat": true,
    "gia": 37.2,
-   "kl_tb20": 762290.0
+   "kl_tb20": 762290.0,
+   "nho": {
+    "cham": [
+     2,
+     4
+    ],
+    "n": 200,
+    "doc": -10,
+    "dinh": 46.14,
+    "day": 34.27,
+    "giua": 39.77,
+    "vi_tri": 0.27,
+    "cham_day": false,
+    "thoat": false
+   }
   },
   {
    "ma": "DIG",
@@ -13652,9 +13551,9 @@
    "n": 73,
    "doc": -11,
    "dinh": 9.71,
-   "day": 8.05,
-   "giua": 8.85,
-   "vi_tri": 0.67,
+   "day": 8.4,
+   "giua": 9.03,
+   "vi_tri": 0.58,
    "cham_day": false,
    "thoat": false,
    "gia": 9.15,
@@ -13662,14 +13561,14 @@
    "nho": {
     "cham": [
      2,
-     2
+     3
     ],
-    "n": 287,
-    "doc": -60,
-    "dinh": 9.37,
-    "day": 6.27,
-    "giua": 7.67,
-    "vi_tri": 0.93,
+    "n": 148,
+    "doc": -34,
+    "dinh": 9.4,
+    "day": 7.6,
+    "giua": 8.45,
+    "vi_tri": 0.86,
     "cham_day": false,
     "thoat": false
    }
@@ -13677,33 +13576,47 @@
   {
    "ma": "DPM",
    "cham": [
-    3,
-    1
+    2,
+    2
    ],
-   "n": 146,
+   "n": 45,
    "doc": -20,
-   "dinh": 21.31,
-   "day": 16.99,
-   "giua": 19.03,
-   "vi_tri": 0.02,
-   "cham_day": true,
+   "dinh": 17.96,
+   "day": 16.55,
+   "giua": 17.24,
+   "vi_tri": 0.34,
+   "cham_day": false,
    "thoat": false,
    "gia": 17.1,
-   "kl_tb20": 1699195.0
+   "kl_tb20": 1699195.0,
+   "nho": {
+    "cham": [
+     2,
+     3
+    ],
+    "n": 189,
+    "doc": -40,
+    "dinh": 19.99,
+    "day": 15.37,
+    "giua": 17.53,
+    "vi_tri": 0.4,
+    "cham_day": false,
+    "thoat": false
+   }
   },
   {
    "ma": "DSE",
    "cham": [
     2,
-    1
+    2
    ],
-   "n": 60,
-   "doc": -13,
-   "dinh": 19.62,
-   "day": 17.48,
-   "giua": 18.52,
-   "vi_tri": 0.38,
-   "cham_day": false,
+   "n": 45,
+   "doc": -12,
+   "dinh": 19.14,
+   "day": 17.9,
+   "giua": 18.51,
+   "vi_tri": 0.29,
+   "cham_day": true,
    "thoat": false,
    "gia": 18.3,
    "kl_tb20": 371830.0,
@@ -13715,9 +13628,9 @@
     "n": 295,
     "doc": -22,
     "dinh": 21.97,
-    "day": 17.04,
-    "giua": 19.35,
-    "vi_tri": 0.28,
+    "day": 17.06,
+    "giua": 19.36,
+    "vi_tri": 0.27,
     "cham_day": false,
     "thoat": false
    }
@@ -13731,27 +13644,13 @@
    "n": 120,
    "doc": -15,
    "dinh": 11.08,
-   "day": 8.55,
-   "giua": 9.74,
-   "vi_tri": 0.57,
+   "day": 8.7,
+   "giua": 9.82,
+   "vi_tri": 0.54,
    "cham_day": false,
    "thoat": false,
    "gia": 9.94,
-   "kl_tb20": 6629695.0,
-   "nho": {
-    "cham": [
-     2,
-     2
-    ],
-    "n": 287,
-    "doc": -47,
-    "dinh": 10.88,
-    "day": 7.32,
-    "giua": 8.93,
-    "vi_tri": 0.77,
-    "cham_day": false,
-    "thoat": false
-   }
+   "kl_tb20": 6629695.0
   },
   {
    "ma": "DXS",
@@ -13759,13 +13658,13 @@
     2,
     2
    ],
-   "n": 75,
-   "doc": -30,
-   "dinh": 4.51,
-   "day": 3.67,
-   "giua": 4.07,
-   "vi_tri": 0.49,
-   "cham_day": false,
+   "n": 36,
+   "doc": -11,
+   "dinh": 4.74,
+   "day": 4.13,
+   "giua": 4.42,
+   "vi_tri": -0.1,
+   "cham_day": true,
    "thoat": false,
    "gia": 4.08,
    "kl_tb20": 1365605.0,
@@ -13777,24 +13676,10 @@
     "n": 147,
     "doc": -46,
     "dinh": 4.65,
-    "day": 3.67,
-    "giua": 4.13,
-    "vi_tri": 0.43,
+    "day": 3.76,
+    "giua": 4.18,
+    "vi_tri": 0.36,
     "cham_day": false,
-    "thoat": false
-   },
-   "ngan": {
-    "cham": [
-     3,
-     2
-    ],
-    "n": 57,
-    "doc": -16,
-    "dinh": 4.76,
-    "day": 3.96,
-    "giua": 4.34,
-    "vi_tri": 0.14,
-    "cham_day": true,
     "thoat": false
    }
   },
@@ -13807,24 +13692,24 @@
    "n": 89,
    "doc": -13,
    "dinh": 16.29,
-   "day": 14.34,
-   "giua": 15.28,
-   "vi_tri": 0.7,
+   "day": 14.41,
+   "giua": 15.32,
+   "vi_tri": 0.69,
    "cham_day": false,
    "thoat": false,
    "gia": 15.7,
    "kl_tb20": 3129455.0,
    "nho": {
     "cham": [
-     5,
-     6
+     3,
+     2
     ],
-    "n": 290,
-    "doc": -28,
-    "dinh": 19.66,
-    "day": 14.47,
-    "giua": 16.87,
-    "vi_tri": 0.26,
+    "n": 150,
+    "doc": -27,
+    "dinh": 16.82,
+    "day": 13.84,
+    "giua": 15.25,
+    "vi_tri": 0.64,
     "cham_day": false,
     "thoat": false
    }
@@ -13832,15 +13717,15 @@
   {
    "ma": "ELC",
    "cham": [
-    3,
-    1
+    5,
+    3
    ],
    "n": 113,
    "doc": -26,
    "dinh": 11.9,
-   "day": 8.9,
-   "giua": 10.29,
-   "vi_tri": 0.83,
+   "day": 9.52,
+   "giua": 10.64,
+   "vi_tri": 0.78,
    "cham_day": false,
    "thoat": false,
    "gia": 11.35,
@@ -13850,12 +13735,12 @@
      4,
      2
     ],
-    "n": 223,
-    "doc": -55,
-    "dinh": 11.35,
-    "day": 7.99,
-    "giua": 9.52,
-    "vi_tri": 0.99,
+    "n": 200,
+    "doc": -38,
+    "dinh": 12.38,
+    "day": 9.62,
+    "giua": 10.91,
+    "vi_tri": 0.65,
     "cham_day": false,
     "thoat": false
    }
@@ -13863,61 +13748,61 @@
   {
    "ma": "EVF",
    "cham": [
-    2,
-    1
+    1,
+    3
    ],
-   "n": 83,
-   "doc": -11,
-   "dinh": 11.57,
-   "day": 9.96,
-   "giua": 10.73,
-   "vi_tri": 0.47,
+   "n": 37,
+   "doc": -12,
+   "dinh": 10.64,
+   "day": 10.09,
+   "giua": 10.36,
+   "vi_tri": 1.04,
    "cham_day": false,
-   "thoat": false,
+   "thoat": true,
    "gia": 10.7,
    "kl_tb20": 802555.0,
    "nho": {
     "cham": [
      5,
-     2
+     4
     ],
     "n": 190,
     "doc": -17,
     "dinh": 12.58,
-    "day": 10.22,
-    "giua": 11.34,
-    "vi_tri": 0.22,
-    "cham_day": false,
+    "day": 10.43,
+    "giua": 11.46,
+    "vi_tri": 0.13,
+    "cham_day": true,
     "thoat": false
    }
   },
   {
    "ma": "FCN",
    "cham": [
-    2,
+    3,
     1
    ],
    "n": 75,
    "doc": -10,
    "dinh": 10.6,
-   "day": 9.3,
-   "giua": 9.93,
-   "vi_tri": 0.58,
+   "day": 9.51,
+   "giua": 10.04,
+   "vi_tri": 0.5,
    "cham_day": false,
    "thoat": false,
    "gia": 10.05,
    "kl_tb20": 571600.0,
    "nho": {
     "cham": [
-     5,
-     1
+     6,
+     2
     ],
     "n": 300,
     "doc": -38,
     "dinh": 11.2,
-    "day": 8.08,
-    "giua": 9.52,
-    "vi_tri": 0.66,
+    "day": 8.54,
+    "giua": 9.78,
+    "vi_tri": 0.59,
     "cham_day": false,
     "thoat": false
    }
@@ -13926,32 +13811,18 @@
    "ma": "FPT",
    "cham": [
     2,
-    1
+    2
    ],
-   "n": 60,
-   "doc": -32,
-   "dinh": 45.12,
-   "day": 39.34,
-   "giua": 42.13,
-   "vi_tri": 1.34,
+   "n": 45,
+   "doc": -23,
+   "dinh": 44.9,
+   "day": 41.02,
+   "giua": 42.92,
+   "vi_tri": 1.58,
    "cham_day": false,
    "thoat": true,
    "gia": 47.6,
-   "kl_tb20": 13469495.0,
-   "nho": {
-    "cham": [
-     2,
-     3
-    ],
-    "n": 223,
-    "doc": -40,
-    "dinh": 57.13,
-    "day": 41.25,
-    "giua": 48.55,
-    "vi_tri": 0.43,
-    "cham_day": false,
-    "thoat": false
-   }
+   "kl_tb20": 13469495.0
   },
   {
    "ma": "FTS",
@@ -13959,41 +13830,27 @@
     2,
     1
    ],
-   "n": 76,
-   "doc": -23,
-   "dinh": 18.13,
-   "day": 14.78,
-   "giua": 16.37,
-   "vi_tri": 0.61,
+   "n": 59,
+   "doc": -13,
+   "dinh": 18.36,
+   "day": 15.46,
+   "giua": 16.85,
+   "vi_tri": 0.47,
    "cham_day": false,
    "thoat": false,
    "gia": 16.8,
    "kl_tb20": 683860.0,
    "nho": {
     "cham": [
-     3,
-     3
-    ],
-    "n": 224,
-    "doc": -22,
-    "dinh": 24.54,
-    "day": 16.4,
-    "giua": 20.06,
-    "vi_tri": 0.06,
-    "cham_day": true,
-    "thoat": false
-   },
-   "ngan": {
-    "cham": [
      2,
-     1
+     2
     ],
-    "n": 59,
-    "doc": -13,
-    "dinh": 18.36,
-    "day": 15.46,
-    "giua": 16.85,
-    "vi_tri": 0.47,
+    "n": 109,
+    "doc": -37,
+    "dinh": 17.93,
+    "day": 14.25,
+    "giua": 15.98,
+    "vi_tri": 0.7,
     "cham_day": false,
     "thoat": false
    }
@@ -14001,44 +13858,30 @@
   {
    "ma": "GAS",
    "cham": [
-    4,
-    3
+    3,
+    2
    ],
-   "n": 62,
-   "doc": -21,
-   "dinh": 71.17,
-   "day": 63.93,
-   "giua": 67.46,
-   "vi_tri": 0.72,
+   "n": 45,
+   "doc": -15,
+   "dinh": 71.36,
+   "day": 65.19,
+   "giua": 68.21,
+   "vi_tri": 0.64,
    "cham_day": false,
    "thoat": false,
    "gia": 69.3,
    "kl_tb20": 769430.0,
    "nho": {
     "cham": [
-     3,
+     2,
      1
     ],
     "n": 146,
     "doc": -12,
     "dinh": 81.89,
-    "day": 57.49,
-    "giua": 68.62,
-    "vi_tri": 0.53,
-    "cham_day": false,
-    "thoat": false
-   },
-   "ngan": {
-    "cham": [
-     3,
-     1
-    ],
-    "n": 58,
-    "doc": -18,
-    "dinh": 71.68,
-    "day": 64.38,
-    "giua": 67.93,
-    "vi_tri": 0.65,
+    "day": 64.5,
+    "giua": 72.68,
+    "vi_tri": 0.3,
     "cham_day": false,
     "thoat": false
    }
@@ -14046,75 +13889,47 @@
   {
    "ma": "GEE",
    "cham": [
-    3,
-    2
+    2,
+    1
    ],
-   "n": 116,
-   "doc": -29,
-   "dinh": 66.69,
-   "day": 45.9,
-   "giua": 55.33,
-   "vi_tri": 0.65,
+   "n": 36,
+   "doc": -28,
+   "dinh": 54.02,
+   "day": 48.96,
+   "giua": 51.43,
+   "vi_tri": 1.75,
    "cham_day": false,
-   "thoat": false,
+   "thoat": true,
    "gia": 58.7,
-   "kl_tb20": 727720.0,
-   "ngan": {
-    "cham": [
-     3,
-     1
-    ],
-    "n": 52,
-    "doc": -12,
-    "dinh": 67.68,
-    "day": 55.39,
-    "giua": 61.23,
-    "vi_tri": 0.28,
-    "cham_day": false,
-    "thoat": false
-   }
+   "kl_tb20": 727720.0
   },
   {
    "ma": "GEL",
    "cham": [
     3,
-    1
+    2
    ],
-   "n": 84,
-   "doc": -13,
-   "dinh": 28.03,
-   "day": 21.53,
-   "giua": 24.57,
-   "vi_tri": 0.28,
+   "n": 34,
+   "doc": -23,
+   "dinh": 23.02,
+   "day": 20.49,
+   "giua": 21.72,
+   "vi_tri": 1.0,
    "cham_day": false,
-   "thoat": false,
+   "thoat": true,
    "gia": 23.2,
    "kl_tb20": 971345.0,
    "nho": {
     "cham": [
      6,
-     1
+     3
     ],
     "n": 200,
     "doc": -34,
     "dinh": 27.34,
-    "day": 18.31,
-    "giua": 22.37,
-    "vi_tri": 0.59,
-    "cham_day": false,
-    "thoat": false
-   },
-   "ngan": {
-    "cham": [
-     2,
-     1
-    ],
-    "n": 55,
-    "doc": -13,
-    "dinh": 26.65,
-    "day": 21.3,
-    "giua": 23.82,
-    "vi_tri": 0.37,
+    "day": 20.77,
+    "giua": 23.83,
+    "vi_tri": 0.4,
     "cham_day": false,
     "thoat": false
    }
@@ -14122,30 +13937,30 @@
   {
    "ma": "GEX",
    "cham": [
-    2,
-    1
+    1,
+    2
    ],
-   "n": 60,
-   "doc": -10,
-   "dinh": 22.55,
-   "day": 17.96,
-   "giua": 20.12,
-   "vi_tri": 0.12,
-   "cham_day": true,
-   "thoat": false,
+   "n": 34,
+   "doc": -25,
+   "dinh": 18.33,
+   "day": 16.83,
+   "giua": 17.56,
+   "vi_tri": 1.01,
+   "cham_day": false,
+   "thoat": true,
    "gia": 18.5,
    "kl_tb20": 9812810.0,
    "nho": {
     "cham": [
-     4,
-     1
+     3,
+     3
     ],
-    "n": 115,
-    "doc": -32,
-    "dinh": 21.61,
-    "day": 14.28,
-    "giua": 17.57,
-    "vi_tri": 0.62,
+    "n": 145,
+    "doc": -43,
+    "dinh": 21.34,
+    "day": 17.4,
+    "giua": 19.27,
+    "vi_tri": 0.28,
     "cham_day": false,
     "thoat": false
    }
@@ -14154,14 +13969,14 @@
    "ma": "GMD",
    "cham": [
     2,
-    1
+    2
    ],
    "n": 36,
    "doc": -14,
    "dinh": 49.97,
-   "day": 43.74,
-   "giua": 46.75,
-   "vi_tri": 0.67,
+   "day": 44.88,
+   "giua": 47.36,
+   "vi_tri": 0.59,
    "cham_day": false,
    "thoat": false,
    "gia": 48.0,
@@ -14171,44 +13986,44 @@
    "ma": "GVR",
    "cham": [
     3,
-    1
+    2
    ],
-   "n": 146,
-   "doc": -19,
-   "dinh": 32.36,
-   "day": 22.26,
-   "giua": 26.84,
-   "vi_tri": 0.69,
+   "n": 45,
+   "doc": -18,
+   "dinh": 28.08,
+   "day": 25.21,
+   "giua": 26.61,
+   "vi_tri": 1.22,
    "cham_day": false,
-   "thoat": false,
+   "thoat": true,
    "gia": 28.9,
    "kl_tb20": 1133075.0,
-   "ngan": {
+   "nho": {
     "cham": [
-     3,
-     1
+     2,
+     2
     ],
-    "n": 52,
+    "n": 146,
     "doc": -19,
-    "dinh": 28.38,
-    "day": 25.17,
-    "giua": 26.73,
-    "vi_tri": 1.12,
+    "dinh": 32.36,
+    "day": 25.94,
+    "giua": 28.98,
+    "vi_tri": 0.48,
     "cham_day": false,
-    "thoat": true
+    "thoat": false
    }
   },
   {
    "ma": "HAG",
    "cham": [
     3,
-    1
+    2
    ],
    "n": 150,
    "doc": -14,
    "dinh": 14.19,
-   "day": 12.2,
-   "giua": 13.16,
+   "day": 12.27,
+   "giua": 13.2,
    "vi_tri": 0.78,
    "cham_day": false,
    "thoat": false,
@@ -14216,15 +14031,15 @@
    "kl_tb20": 2495425.0,
    "nho": {
     "cham": [
-     7,
+     8,
      2
     ],
     "n": 260,
     "doc": -26,
     "dinh": 14.25,
-    "day": 11.45,
-    "giua": 12.77,
-    "vi_tri": 0.83,
+    "day": 11.73,
+    "giua": 12.93,
+    "vi_tri": 0.81,
     "cham_day": false,
     "thoat": false
    }
@@ -14235,30 +14050,16 @@
     3,
     2
    ],
-   "n": 197,
-   "doc": -28,
-   "dinh": 49.54,
-   "day": 35.15,
-   "giua": 41.73,
-   "vi_tri": 0.77,
+   "n": 46,
+   "doc": -16,
+   "dinh": 44.86,
+   "day": 40.33,
+   "giua": 42.53,
+   "vi_tri": 1.17,
    "cham_day": false,
-   "thoat": false,
+   "thoat": true,
    "gia": 45.85,
-   "kl_tb20": 236195.0,
-   "ngan": {
-    "cham": [
-     3,
-     2
-    ],
-    "n": 46,
-    "doc": -16,
-    "dinh": 44.86,
-    "day": 40.16,
-    "giua": 42.44,
-    "vi_tri": 1.16,
-    "cham_day": false,
-    "thoat": true
-   }
+   "kl_tb20": 236195.0
   },
   {
    "ma": "HCM",
@@ -14269,9 +14070,9 @@
    "n": 60,
    "doc": -12,
    "dinh": 22.84,
-   "day": 20.42,
-   "giua": 21.6,
-   "vi_tri": 0.83,
+   "day": 20.82,
+   "giua": 21.8,
+   "vi_tri": 0.79,
    "cham_day": false,
    "thoat": false,
    "gia": 22.45,
@@ -14281,32 +14082,18 @@
    "ma": "HDC",
    "cham": [
     2,
-    1
+    2
    ],
    "n": 120,
    "doc": -31,
    "dinh": 10.99,
-   "day": 7.74,
-   "giua": 9.22,
-   "vi_tri": 0.86,
+   "day": 8.27,
+   "giua": 9.53,
+   "vi_tri": 0.83,
    "cham_day": false,
    "thoat": false,
    "gia": 10.5,
-   "kl_tb20": 2613150.0,
-   "nho": {
-    "cham": [
-     5,
-     2
-    ],
-    "n": 250,
-    "doc": -46,
-    "dinh": 12.23,
-    "day": 8.21,
-    "giua": 10.02,
-    "vi_tri": 0.61,
-    "cham_day": false,
-    "thoat": false
-   }
+   "kl_tb20": 2613150.0
   },
   {
    "ma": "HHS",
@@ -14317,24 +14104,24 @@
    "n": 76,
    "doc": -12,
    "dinh": 9.79,
-   "day": 7.75,
-   "giua": 8.71,
-   "vi_tri": 0.08,
+   "day": 8.06,
+   "giua": 8.88,
+   "vi_tri": -0.11,
    "cham_day": true,
    "thoat": false,
    "gia": 7.91,
    "kl_tb20": 782750.0,
    "nho": {
     "cham": [
-     3,
-     1
+     4,
+     2
     ],
     "n": 170,
     "doc": -34,
     "dinh": 9.61,
-    "day": 7.03,
-    "giua": 8.22,
-    "vi_tri": 0.37,
+    "day": 7.49,
+    "giua": 8.48,
+    "vi_tri": 0.21,
     "cham_day": false,
     "thoat": false
    }
@@ -14348,24 +14135,24 @@
    "n": 84,
    "doc": -11,
    "dinh": 9.31,
-   "day": 8.02,
-   "giua": 8.64,
-   "vi_tri": 0.84,
+   "day": 8.22,
+   "giua": 8.74,
+   "vi_tri": 0.81,
    "cham_day": false,
    "thoat": false,
    "gia": 9.1,
    "kl_tb20": 2105370.0,
    "nho": {
     "cham": [
-     3,
-     1
+     4,
+     5
     ],
     "n": 300,
     "doc": -38,
     "dinh": 9.75,
-    "day": 7.56,
-    "giua": 8.59,
-    "vi_tri": 0.72,
+    "day": 7.97,
+    "giua": 8.82,
+    "vi_tri": 0.65,
     "cham_day": false,
     "thoat": false
    }
@@ -14376,12 +14163,12 @@
     2,
     2
    ],
-   "n": 90,
-   "doc": -13,
-   "dinh": 6.0,
-   "day": 4.8,
-   "giua": 5.37,
-   "vi_tri": 0.35,
+   "n": 30,
+   "doc": -18,
+   "dinh": 5.28,
+   "day": 4.84,
+   "giua": 5.05,
+   "vi_tri": 0.76,
    "cham_day": false,
    "thoat": false,
    "gia": 5.2,
@@ -14394,23 +14181,9 @@
     "n": 146,
     "doc": -34,
     "dinh": 5.64,
-    "day": 4.64,
+    "day": 4.65,
     "giua": 5.12,
     "vi_tri": 0.57,
-    "cham_day": false,
-    "thoat": false
-   },
-   "ngan": {
-    "cham": [
-     2,
-     1
-    ],
-    "n": 30,
-    "doc": -18,
-    "dinh": 5.28,
-    "day": 4.23,
-    "giua": 4.72,
-    "vi_tri": 0.9,
     "cham_day": false,
     "thoat": false
    }
@@ -14418,15 +14191,15 @@
   {
    "ma": "HPG",
    "cham": [
-    4,
-    1
+    3,
+    2
    ],
    "n": 120,
    "doc": -12,
    "dinh": 20.91,
-   "day": 18.19,
-   "giua": 19.51,
-   "vi_tri": 0.6,
+   "day": 18.6,
+   "giua": 19.73,
+   "vi_tri": 0.52,
    "cham_day": false,
    "thoat": false,
    "gia": 19.8,
@@ -14434,14 +14207,14 @@
    "nho": {
     "cham": [
      3,
-     2
+     4
     ],
     "n": 201,
     "doc": -17,
     "dinh": 22.12,
-    "day": 18.45,
-    "giua": 20.2,
-    "vi_tri": 0.39,
+    "day": 18.74,
+    "giua": 20.36,
+    "vi_tri": 0.33,
     "cham_day": false,
     "thoat": false
    }
@@ -14449,17 +14222,17 @@
   {
    "ma": "HSG",
    "cham": [
-    3,
-    1
+    2,
+    2
    ],
-   "n": 140,
-   "doc": -16,
-   "dinh": 10.89,
-   "day": 8.6,
-   "giua": 9.67,
-   "vi_tri": 0.74,
+   "n": 31,
+   "doc": -14,
+   "dinh": 9.81,
+   "day": 8.86,
+   "giua": 9.33,
+   "vi_tri": 1.38,
    "cham_day": false,
-   "thoat": false,
+   "thoat": true,
    "gia": 10.25,
    "kl_tb20": 3158625.0,
    "nho": {
@@ -14470,54 +14243,40 @@
     "n": 300,
     "doc": -25,
     "dinh": 11.12,
-    "day": 8.83,
+    "day": 8.84,
     "giua": 9.91,
     "vi_tri": 0.64,
     "cham_day": false,
     "thoat": false
-   },
-   "ngan": {
-    "cham": [
-     2,
-     2
-    ],
-    "n": 31,
-    "doc": -14,
-    "dinh": 9.81,
-    "day": 8.86,
-    "giua": 9.33,
-    "vi_tri": 1.38,
-    "cham_day": false,
-    "thoat": true
    }
   },
   {
    "ma": "HUT",
    "cham": [
     3,
-    1
+    3
    ],
    "n": 89,
    "doc": -14,
    "dinh": 12.54,
-   "day": 10.63,
-   "giua": 11.55,
-   "vi_tri": 0.82,
+   "day": 11.01,
+   "giua": 11.75,
+   "vi_tri": 0.78,
    "cham_day": false,
    "thoat": false,
    "gia": 12.2,
    "kl_tb20": 2505505.0,
    "nho": {
     "cham": [
-     3,
-     2
+     4,
+     3
     ],
-    "n": 274,
-    "doc": -16,
-    "dinh": 15.75,
-    "day": 11.16,
-    "giua": 13.26,
-    "vi_tri": 0.26,
+    "n": 177,
+    "doc": -32,
+    "dinh": 12.38,
+    "day": 10.59,
+    "giua": 11.45,
+    "vi_tri": 0.89,
     "cham_day": false,
     "thoat": false
    }
@@ -14531,40 +14290,26 @@
    "n": 120,
    "doc": -27,
    "dinh": 15.07,
-   "day": 11.51,
-   "giua": 13.17,
-   "vi_tri": 0.49,
+   "day": 11.56,
+   "giua": 13.2,
+   "vi_tri": 0.48,
    "cham_day": false,
    "thoat": false,
    "gia": 13.15,
-   "kl_tb20": 8922030.0,
-   "nho": {
-    "cham": [
-     2,
-     3
-    ],
-    "n": 199,
-    "doc": -28,
-    "dinh": 18.6,
-    "day": 12.08,
-    "giua": 14.99,
-    "vi_tri": 0.19,
-    "cham_day": false,
-    "thoat": false
-   }
+   "kl_tb20": 8922030.0
   },
   {
    "ma": "KHG",
    "cham": [
     2,
-    1
+    3
    ],
    "n": 107,
    "doc": -14,
    "dinh": 4.5,
-   "day": 4.04,
-   "giua": 4.26,
-   "vi_tri": 0.35,
+   "day": 4.06,
+   "giua": 4.28,
+   "vi_tri": 0.31,
    "cham_day": false,
    "thoat": false,
    "gia": 4.2,
@@ -14574,12 +14319,12 @@
      3,
      2
     ],
-    "n": 277,
-    "doc": -50,
-    "dinh": 4.39,
-    "day": 3.12,
-    "giua": 3.7,
-    "vi_tri": 0.86,
+    "n": 200,
+    "doc": -32,
+    "dinh": 4.45,
+    "day": 3.51,
+    "giua": 3.95,
+    "vi_tri": 0.75,
     "cham_day": false,
     "thoat": false
    }
@@ -14587,29 +14332,29 @@
   {
    "ma": "KSB",
    "cham": [
-    3,
-    1
+    1,
+    2
    ],
-   "n": 120,
-   "doc": -10,
-   "dinh": 13.54,
-   "day": 11.28,
-   "giua": 12.36,
-   "vi_tri": 0.1,
-   "cham_day": true,
-   "thoat": false,
+   "n": 39,
+   "doc": -22,
+   "dinh": 10.95,
+   "day": 10.25,
+   "giua": 10.6,
+   "vi_tri": 1.64,
+   "cham_day": false,
+   "thoat": true,
    "gia": 11.5,
    "kl_tb20": 578510.0,
    "nho": {
     "cham": [
      6,
-     3
+     4
     ],
     "n": 300,
     "doc": -32,
     "dinh": 13.97,
-    "day": 11.23,
-    "giua": 12.52,
+    "day": 11.24,
+    "giua": 12.53,
     "vi_tri": 0.1,
     "cham_day": true,
     "thoat": false
@@ -14618,14 +14363,14 @@
   {
    "ma": "LPB",
    "cham": [
-    4,
+    3,
     2
    ],
-   "n": 60,
-   "doc": -30,
-   "dinh": 33.85,
-   "day": 28.52,
-   "giua": 31.07,
+   "n": 35,
+   "doc": -20,
+   "dinh": 33.48,
+   "day": 29.68,
+   "giua": 31.52,
    "vi_tri": 0.8,
    "cham_day": false,
    "thoat": false,
@@ -14633,16 +14378,16 @@
    "kl_tb20": 1862515.0,
    "nho": {
     "cham": [
-     2,
-     2
+     4,
+     3
     ],
-    "n": 118,
-    "doc": -22,
-    "dinh": 45.75,
-    "day": 31.21,
-    "giua": 37.79,
-    "vi_tri": 0.13,
-    "cham_day": true,
+    "n": 84,
+    "doc": -36,
+    "dinh": 34.72,
+    "day": 29.69,
+    "giua": 32.11,
+    "vi_tri": 0.62,
+    "cham_day": false,
     "thoat": false
    }
   },
@@ -14655,9 +14400,9 @@
    "n": 76,
    "doc": -11,
    "dinh": 18.88,
-   "day": 17.38,
-   "giua": 18.12,
-   "vi_tri": 0.5,
+   "day": 17.41,
+   "giua": 18.13,
+   "vi_tri": 0.49,
    "cham_day": false,
    "thoat": false,
    "gia": 18.15,
@@ -14665,14 +14410,14 @@
    "nho": {
     "cham": [
      3,
-     1
+     3
     ],
     "n": 206,
     "doc": -16,
     "dinh": 19.95,
-    "day": 16.44,
-    "giua": 18.11,
-    "vi_tri": 0.51,
+    "day": 16.98,
+    "giua": 18.4,
+    "vi_tri": 0.41,
     "cham_day": false,
     "thoat": false
    }
@@ -14680,30 +14425,30 @@
   {
    "ma": "MBS",
    "cham": [
-    2,
+    3,
     1
    ],
    "n": 60,
    "doc": -14,
    "dinh": 14.8,
-   "day": 11.97,
-   "giua": 13.31,
-   "vi_tri": 0.92,
+   "day": 12.27,
+   "giua": 13.48,
+   "vi_tri": 0.91,
    "cham_day": false,
    "thoat": false,
    "gia": 14.6,
    "kl_tb20": 2418065.0,
    "nho": {
     "cham": [
-     6,
-     3
+     2,
+     2
     ],
-    "n": 294,
-    "doc": -42,
-    "dinh": 16.04,
-    "day": 11.39,
-    "giua": 13.52,
-    "vi_tri": 0.72,
+    "n": 108,
+    "doc": -32,
+    "dinh": 14.68,
+    "day": 11.44,
+    "giua": 12.96,
+    "vi_tri": 0.96,
     "cham_day": false,
     "thoat": false
    }
@@ -14712,14 +14457,14 @@
    "ma": "MCH",
    "cham": [
     4,
-    2
+    3
    ],
    "n": 195,
    "doc": -15,
    "dinh": 138.67,
-   "day": 108.48,
-   "giua": 122.65,
-   "vi_tri": 0.47,
+   "day": 110.62,
+   "giua": 123.85,
+   "vi_tri": 0.43,
    "cham_day": false,
    "thoat": false,
    "gia": 122.0,
@@ -14728,15 +14473,15 @@
   {
    "ma": "MSN",
    "cham": [
-    3,
-    1
+    1,
+    2
    ],
-   "n": 164,
-   "doc": -11,
-   "dinh": 73.74,
-   "day": 57.7,
-   "giua": 65.23,
-   "vi_tri": 0.61,
+   "n": 35,
+   "doc": -10,
+   "dinh": 67.6,
+   "day": 64.86,
+   "giua": 66.21,
+   "vi_tri": 0.71,
    "cham_day": false,
    "thoat": false,
    "gia": 67.0,
@@ -14749,9 +14494,9 @@
     "n": 287,
     "doc": -22,
     "dinh": 73.02,
-    "day": 55.82,
-    "giua": 63.84,
-    "vi_tri": 0.68,
+    "day": 56.6,
+    "giua": 64.29,
+    "vi_tri": 0.66,
     "cham_day": false,
     "thoat": false
    }
@@ -14759,32 +14504,46 @@
   {
    "ma": "MST",
    "cham": [
-    3,
-    1
+    2,
+    2
    ],
-   "n": 60,
-   "doc": -11,
-   "dinh": 8.72,
-   "day": 7.44,
-   "giua": 8.05,
-   "vi_tri": 0.44,
+   "n": 44,
+   "doc": -12,
+   "dinh": 8.32,
+   "day": 7.63,
+   "giua": 7.97,
+   "vi_tri": 0.51,
    "cham_day": false,
    "thoat": false,
    "gia": 8.0,
-   "kl_tb20": 1248750.0
+   "kl_tb20": 1248750.0,
+   "nho": {
+    "cham": [
+     2,
+     3
+    ],
+    "n": 92,
+    "doc": -16,
+    "dinh": 8.98,
+    "day": 7.9,
+    "giua": 8.42,
+    "vi_tri": 0.08,
+    "cham_day": true,
+    "thoat": false
+   }
   },
   {
    "ma": "MWG",
    "cham": [
     4,
-    1
+    3
    ],
    "n": 200,
    "doc": -19,
    "dinh": 74.02,
-   "day": 54.87,
-   "giua": 63.73,
-   "vi_tri": 0.78,
+   "day": 59.31,
+   "giua": 66.26,
+   "vi_tri": 0.7,
    "cham_day": false,
    "thoat": false,
    "gia": 69.3,
@@ -14794,30 +14553,30 @@
    "ma": "MZG",
    "cham": [
     3,
-    1
+    3
    ],
-   "n": 75,
-   "doc": -15,
-   "dinh": 10.85,
-   "day": 8.45,
-   "giua": 9.58,
-   "vi_tri": 0.41,
+   "n": 45,
+   "doc": -18,
+   "dinh": 9.8,
+   "day": 8.89,
+   "giua": 9.34,
+   "vi_tri": 0.5,
    "cham_day": false,
    "thoat": false,
    "gia": 9.38,
    "kl_tb20": 974090.0,
-   "ngan": {
+   "nho": {
     "cham": [
      2,
-     1
+     2
     ],
-    "n": 46,
-    "doc": -18,
-    "dinh": 9.8,
-    "day": 8.24,
-    "giua": 8.99,
-    "vi_tri": 0.72,
-    "cham_day": false,
+    "n": 75,
+    "doc": -15,
+    "dinh": 10.85,
+    "day": 9.3,
+    "giua": 10.05,
+    "vi_tri": 0.04,
+    "cham_day": true,
     "thoat": false
    }
   },
@@ -14830,9 +14589,9 @@
    "n": 69,
    "doc": -11,
    "dinh": 23.17,
-   "day": 19.54,
-   "giua": 21.28,
-   "vi_tri": 0.1,
+   "day": 19.63,
+   "giua": 21.33,
+   "vi_tri": 0.07,
    "cham_day": true,
    "thoat": false,
    "gia": 19.9,
@@ -14842,12 +14601,12 @@
      5,
      2
     ],
-    "n": 277,
-    "doc": -42,
-    "dinh": 22.93,
-    "day": 15.91,
-    "giua": 19.1,
-    "vi_tri": 0.61,
+    "n": 250,
+    "doc": -34,
+    "dinh": 23.14,
+    "day": 17.16,
+    "giua": 19.93,
+    "vi_tri": 0.49,
     "cham_day": false,
     "thoat": false
    }
@@ -14855,64 +14614,50 @@
   {
    "ma": "NVL",
    "cham": [
-    2,
-    3
+    3,
+    2
    ],
-   "n": 146,
-   "doc": -30,
-   "dinh": 11.38,
-   "day": 8.46,
-   "giua": 9.81,
-   "vi_tri": 0.55,
+   "n": 44,
+   "doc": -10,
+   "dinh": 10.12,
+   "day": 9.37,
+   "giua": 9.74,
+   "vi_tri": 0.79,
    "cham_day": false,
    "thoat": false,
    "gia": 9.98,
    "kl_tb20": 11553480.0,
-   "ngan": {
+   "nho": {
     "cham": [
      2,
-     1
+     3
     ],
-    "n": 59,
-    "doc": -25,
-    "dinh": 9.84,
-    "day": 7.46,
-    "giua": 8.57,
-    "vi_tri": 1.03,
+    "n": 146,
+    "doc": -30,
+    "dinh": 11.38,
+    "day": 8.47,
+    "giua": 9.82,
+    "vi_tri": 0.55,
     "cham_day": false,
-    "thoat": true
+    "thoat": false
    }
   },
   {
    "ma": "OIL",
    "cham": [
-    3,
+    2,
     1
    ],
-   "n": 60,
-   "doc": -17,
-   "dinh": 12.19,
-   "day": 10.61,
-   "giua": 11.37,
-   "vi_tri": 0.3,
-   "cham_day": false,
+   "n": 45,
+   "doc": -14,
+   "dinh": 11.99,
+   "day": 10.98,
+   "giua": 11.47,
+   "vi_tri": 0.09,
+   "cham_day": true,
    "thoat": false,
    "gia": 11.1,
-   "kl_tb20": 796125.0,
-   "nho": {
-    "cham": [
-     2,
-     1
-    ],
-    "n": 146,
-    "doc": -25,
-    "dinh": 12.81,
-    "day": 8.98,
-    "giua": 10.73,
-    "vi_tri": 0.59,
-    "cham_day": false,
-    "thoat": false
-   }
+   "kl_tb20": 796125.0
   },
   {
    "ma": "PAN",
@@ -14920,27 +14665,27 @@
     2,
     1
    ],
-   "n": 89,
-   "doc": -18,
-   "dinh": 17.57,
-   "day": 14.3,
-   "giua": 15.85,
-   "vi_tri": 0.62,
+   "n": 45,
+   "doc": -20,
+   "dinh": 15.26,
+   "day": 13.91,
+   "giua": 14.57,
+   "vi_tri": 1.65,
    "cham_day": false,
-   "thoat": false,
+   "thoat": true,
    "gia": 16.3,
    "kl_tb20": 980780.0,
    "nho": {
     "cham": [
-     2,
-     1
+     3,
+     2
     ],
-    "n": 198,
-    "doc": -17,
-    "dinh": 22.17,
-    "day": 14.54,
-    "giua": 17.95,
-    "vi_tri": 0.27,
+    "n": 141,
+    "doc": -34,
+    "dinh": 17.06,
+    "day": 14.22,
+    "giua": 15.57,
+    "vi_tri": 0.73,
     "cham_day": false,
     "thoat": false
    }
@@ -14954,7 +14699,7 @@
    "n": 90,
    "doc": -10,
    "dinh": 19.47,
-   "day": 15.06,
+   "day": 15.08,
    "giua": 17.13,
    "vi_tri": 0.69,
    "cham_day": false,
@@ -14966,45 +14711,31 @@
    "ma": "PDR",
    "cham": [
     3,
-    1
+    3
    ],
    "n": 120,
    "doc": -23,
    "dinh": 11.53,
-   "day": 8.44,
-   "giua": 9.87,
-   "vi_tri": 0.71,
+   "day": 9.37,
+   "giua": 10.4,
+   "vi_tri": 0.56,
    "cham_day": false,
    "thoat": false,
    "gia": 10.55,
-   "kl_tb20": 4625630.0,
-   "nho": {
-    "cham": [
-     4,
-     2
-    ],
-    "n": 288,
-    "doc": -58,
-    "dinh": 11.36,
-    "day": 7.69,
-    "giua": 9.35,
-    "vi_tri": 0.8,
-    "cham_day": false,
-    "thoat": false
-   }
+   "kl_tb20": 4625630.0
   },
   {
    "ma": "PHP",
    "cham": [
-    3,
+    2,
     1
    ],
-   "n": 47,
-   "doc": -20,
-   "dinh": 41.56,
-   "day": 35.92,
-   "giua": 38.64,
-   "vi_tri": 1.06,
+   "n": 44,
+   "doc": -21,
+   "dinh": 41.1,
+   "day": 37.61,
+   "giua": 39.32,
+   "vi_tri": 1.21,
    "cham_day": false,
    "thoat": true,
    "gia": 42.1,
@@ -15013,30 +14744,30 @@
   {
    "ma": "PHR",
    "cham": [
-    3,
-    1
+    2,
+    2
    ],
-   "n": 113,
-   "doc": -10,
-   "dinh": 32.5,
-   "day": 26.21,
-   "giua": 29.19,
-   "vi_tri": 0.31,
+   "n": 45,
+   "doc": -19,
+   "dinh": 27.25,
+   "day": 25.04,
+   "giua": 26.12,
+   "vi_tri": 1.28,
    "cham_day": false,
-   "thoat": false,
+   "thoat": true,
    "gia": 28.05,
    "kl_tb20": 402330.0,
-   "ngan": {
+   "nho": {
     "cham": [
      2,
      1
     ],
-    "n": 51,
-    "doc": -17,
-    "dinh": 28.8,
-    "day": 25.35,
-    "giua": 27.02,
-    "vi_tri": 0.77,
+    "n": 143,
+    "doc": -23,
+    "dinh": 31.14,
+    "day": 25.1,
+    "giua": 27.96,
+    "vi_tri": 0.51,
     "cham_day": false,
     "thoat": false
    }
@@ -15044,47 +14775,19 @@
   {
    "ma": "PLX",
    "cham": [
-    2,
-    1
+    3,
+    2
    ],
-   "n": 62,
-   "doc": -17,
-   "dinh": 32.74,
-   "day": 28.16,
-   "giua": 30.36,
-   "vi_tri": 0.23,
+   "n": 45,
+   "doc": -23,
+   "dinh": 29.78,
+   "day": 27.37,
+   "giua": 28.55,
+   "vi_tri": 0.72,
    "cham_day": false,
    "thoat": false,
    "gia": 29.25,
-   "kl_tb20": 1355420.0,
-   "nho": {
-    "cham": [
-     4,
-     1
-    ],
-    "n": 145,
-    "doc": -21,
-    "dinh": 35.62,
-    "day": 26.06,
-    "giua": 30.47,
-    "vi_tri": 0.36,
-    "cham_day": false,
-    "thoat": false
-   },
-   "ngan": {
-    "cham": [
-     3,
-     2
-    ],
-    "n": 45,
-    "doc": -23,
-    "dinh": 29.78,
-    "day": 27.26,
-    "giua": 28.49,
-    "vi_tri": 0.73,
-    "cham_day": false,
-    "thoat": false
-   }
+   "kl_tb20": 1355420.0
   },
   {
    "ma": "PNJ",
@@ -15092,58 +14795,58 @@
     2,
     1
    ],
-   "n": 75,
-   "doc": -76,
-   "dinh": 11.14,
-   "day": 7.51,
-   "giua": 9.15,
-   "vi_tri": 1.13,
+   "n": 37,
+   "doc": -45,
+   "dinh": 11.39,
+   "day": 9.19,
+   "giua": 10.23,
+   "vi_tri": 1.15,
    "cham_day": false,
    "thoat": true,
    "gia": 11.95,
-   "kl_tb20": 6916300.0
+   "kl_tb20": 6916300.0,
+   "nho": {
+    "cham": [
+     2,
+     2
+    ],
+    "n": 75,
+    "doc": -76,
+    "dinh": 11.14,
+    "day": 8.64,
+    "giua": 9.81,
+    "vi_tri": 1.2,
+    "cham_day": false,
+    "thoat": true
+   }
   },
   {
    "ma": "PVD",
    "cham": [
-    3,
-    1
+    2,
+    2
    ],
-   "n": 62,
-   "doc": -16,
-   "dinh": 17.05,
-   "day": 13.99,
-   "giua": 15.44,
-   "vi_tri": 0.7,
+   "n": 34,
+   "doc": -23,
+   "dinh": 14.9,
+   "day": 13.39,
+   "giua": 14.12,
+   "vi_tri": 1.66,
    "cham_day": false,
-   "thoat": false,
+   "thoat": true,
    "gia": 16.1,
    "kl_tb20": 4385100.0,
    "nho": {
     "cham": [
-     4,
-     4
+     5,
+     3
     ],
-    "n": 196,
-    "doc": -35,
-    "dinh": 17.84,
-    "day": 12.56,
-    "giua": 14.97,
-    "vi_tri": 0.7,
-    "cham_day": false,
-    "thoat": false
-   },
-   "ngan": {
-    "cham": [
-     3,
-     1
-    ],
-    "n": 59,
-    "doc": -12,
-    "dinh": 17.16,
-    "day": 14.15,
-    "giua": 15.58,
-    "vi_tri": 0.66,
+    "n": 146,
+    "doc": -14,
+    "dinh": 18.65,
+    "day": 15.17,
+    "giua": 16.82,
+    "vi_tri": 0.28,
     "cham_day": false,
     "thoat": false
    }
@@ -15152,32 +14855,18 @@
    "ma": "PVS",
    "cham": [
     2,
-    1
+    2
    ],
-   "n": 197,
-   "doc": -33,
-   "dinh": 31.45,
-   "day": 20.63,
-   "giua": 25.47,
-   "vi_tri": 0.58,
+   "n": 45,
+   "doc": -23,
+   "dinh": 26.93,
+   "day": 22.93,
+   "giua": 24.85,
+   "vi_tri": 0.84,
    "cham_day": false,
    "thoat": false,
    "gia": 26.4,
-   "kl_tb20": 2754080.0,
-   "ngan": {
-    "cham": [
-     2,
-     2
-    ],
-    "n": 45,
-    "doc": -23,
-    "dinh": 26.93,
-    "day": 22.92,
-    "giua": 24.84,
-    "vi_tri": 0.84,
-    "cham_day": false,
-    "thoat": false
-   }
+   "kl_tb20": 2754080.0
   },
   {
    "ma": "PVT",
@@ -15185,29 +14874,46 @@
     3,
     2
    ],
-   "n": 46,
-   "doc": -33,
-   "dinh": 17.64,
-   "day": 15.57,
-   "giua": 16.57,
-   "vi_tri": 0.87,
+   "n": 45,
+   "doc": -32,
+   "dinh": 17.68,
+   "day": 15.8,
+   "giua": 16.71,
+   "vi_tri": 0.84,
    "cham_day": false,
    "thoat": false,
    "gia": 17.5,
    "kl_tb20": 3105450.0
   },
   {
+   "ma": "QNS",
+   "cham": [
+    1,
+    1
+   ],
+   "n": 50,
+   "doc": -12,
+   "dinh": 46.52,
+   "day": 44.77,
+   "giua": 45.64,
+   "vi_tri": 2.49,
+   "cham_day": false,
+   "thoat": true,
+   "gia": 49.4,
+   "kl_tb20": 133540.0
+  },
+  {
    "ma": "REE",
    "cham": [
     2,
-    1
+    3
    ],
    "n": 144,
    "doc": -13,
    "dinh": 47.48,
-   "day": 38.55,
-   "giua": 42.78,
-   "vi_tri": 0.61,
+   "day": 41.83,
+   "giua": 44.57,
+   "vi_tri": 0.36,
    "cham_day": false,
    "thoat": false,
    "gia": 43.85,
@@ -15222,8 +14928,8 @@
    "n": 76,
    "doc": -11,
    "dinh": 21.45,
-   "day": 19.49,
-   "giua": 20.45,
+   "day": 19.59,
+   "giua": 20.5,
    "vi_tri": 1.08,
    "cham_day": false,
    "thoat": true,
@@ -15231,15 +14937,15 @@
    "kl_tb20": 1095960.0,
    "nho": {
     "cham": [
-     5,
-     1
+     4,
+     2
     ],
     "n": 291,
     "doc": -10,
     "dinh": 23.52,
-    "day": 17.96,
-    "giua": 20.55,
-    "vi_tri": 0.69,
+    "day": 18.78,
+    "giua": 21.01,
+    "vi_tri": 0.63,
     "cham_day": false,
     "thoat": false
    }
@@ -15248,61 +14954,30 @@
    "ma": "SHB",
    "cham": [
     2,
-    1
+    2
    ],
    "n": 60,
    "doc": -13,
    "dinh": 10.26,
-   "day": 8.6,
-   "giua": 9.39,
-   "vi_tri": 0.95,
+   "day": 9.65,
+   "giua": 9.95,
+   "vi_tri": 0.87,
    "cham_day": false,
    "thoat": false,
    "gia": 10.2,
    "kl_tb20": 25625100.0,
    "nho": {
     "cham": [
-     5,
-     1
+     6,
+     3
     ],
     "n": 293,
     "doc": -27,
     "dinh": 13.26,
-    "day": 9.1,
-    "giua": 10.98,
-    "vi_tri": 0.3,
-    "cham_day": false,
-    "thoat": false
-   }
-  },
-  {
-   "ma": "SHS",
-   "cham": [
-    2,
-    1
-   ],
-   "n": 109,
-   "doc": -34,
-   "dinh": 12.63,
-   "day": 8.66,
-   "giua": 10.46,
-   "vi_tri": 0.88,
-   "cham_day": false,
-   "thoat": false,
-   "gia": 12.1,
-   "kl_tb20": 7055510.0,
-   "nho": {
-    "cham": [
-     2,
-     2
-    ],
-    "n": 294,
-    "doc": -47,
-    "dinh": 14.43,
-    "day": 9.39,
-    "giua": 11.64,
-    "vi_tri": 0.59,
-    "cham_day": false,
+    "day": 9.92,
+    "giua": 11.47,
+    "vi_tri": 0.09,
+    "cham_day": true,
     "thoat": false
    }
   },
@@ -15315,74 +14990,60 @@
    "n": 148,
    "doc": -10,
    "dinh": 45.59,
-   "day": 39.05,
-   "giua": 42.19,
-   "vi_tri": 0.55,
+   "day": 39.19,
+   "giua": 42.27,
+   "vi_tri": 0.54,
    "cham_day": false,
    "thoat": false,
    "gia": 42.55,
    "kl_tb20": 118560.0
   },
   {
+   "ma": "SSB",
+   "cham": [
+    3,
+    2
+   ],
+   "n": 45,
+   "doc": -17,
+   "dinh": 14.42,
+   "day": 12.97,
+   "giua": 13.67,
+   "vi_tri": 1.21,
+   "cham_day": false,
+   "thoat": true,
+   "gia": 14.8,
+   "kl_tb20": 2512575.0
+  },
+  {
    "ma": "SSI",
    "cham": [
     3,
-    1
+    3
    ],
    "n": 60,
    "doc": -10,
    "dinh": 19.57,
-   "day": 17.29,
-   "giua": 18.39,
-   "vi_tri": 0.38,
+   "day": 17.62,
+   "giua": 18.57,
+   "vi_tri": 0.27,
    "cham_day": false,
    "thoat": false,
    "gia": 18.15,
    "kl_tb20": 15215090.0,
    "nho": {
     "cham": [
-     5,
+     4,
      4
     ],
     "n": 290,
     "doc": -36,
     "dinh": 20.18,
-    "day": 14.98,
-    "giua": 17.39,
-    "vi_tri": 0.64,
+    "day": 15.2,
+    "giua": 17.51,
+    "vi_tri": 0.62,
     "cham_day": false,
     "thoat": false
-   }
-  },
-  {
-   "ma": "TCB",
-   "cham": [
-    2,
-    2
-   ],
-   "n": 73,
-   "doc": -16,
-   "dinh": 29.5,
-   "day": 19.09,
-   "giua": 23.73,
-   "vi_tri": 0.21,
-   "cham_day": false,
-   "thoat": false,
-   "gia": 21.0,
-   "kl_tb20": 12116755.0,
-   "ngan": {
-    "cham": [
-     2,
-     2
-    ],
-    "n": 55,
-    "doc": -40,
-    "dinh": 20.3,
-    "day": 15.24,
-    "giua": 17.59,
-    "vi_tri": 1.09,
-    "cham_day": false,
-    "thoat": true
    }
   },
   {
@@ -15391,43 +15052,43 @@
     2,
     2
    ],
-   "n": 74,
-   "doc": -15,
-   "dinh": 15.18,
-   "day": 13.1,
-   "giua": 14.1,
-   "vi_tri": 0.19,
-   "cham_day": true,
+   "n": 32,
+   "doc": -16,
+   "dinh": 13.71,
+   "day": 12.72,
+   "giua": 13.21,
+   "vi_tri": 0.72,
+   "cham_day": false,
    "thoat": false,
    "gia": 13.5,
    "kl_tb20": 819275.0,
    "nho": {
     "cham": [
      4,
-     2
+     4
     ],
     "n": 225,
     "doc": -36,
     "dinh": 16.84,
-    "day": 12.51,
-    "giua": 14.51,
-    "vi_tri": 0.25,
-    "cham_day": false,
+    "day": 13.21,
+    "giua": 14.91,
+    "vi_tri": 0.08,
+    "cham_day": true,
     "thoat": false
    }
   },
   {
    "ma": "TCX",
    "cham": [
-    3,
+    2,
     1
    ],
-   "n": 60,
-   "doc": -17,
-   "dinh": 26.94,
-   "day": 23.13,
-   "giua": 24.96,
-   "vi_tri": 1.02,
+   "n": 36,
+   "doc": -10,
+   "dinh": 26.99,
+   "day": 24.0,
+   "giua": 25.45,
+   "vi_tri": 1.01,
    "cham_day": false,
    "thoat": true,
    "gia": 27.1,
@@ -15435,14 +15096,14 @@
    "nho": {
     "cham": [
      3,
-     1
+     3
     ],
     "n": 202,
     "doc": -29,
     "dinh": 31.53,
-    "day": 23.14,
-    "giua": 27.01,
-    "vi_tri": 0.5,
+    "day": 24.32,
+    "giua": 27.69,
+    "vi_tri": 0.41,
     "cham_day": false,
     "thoat": false
    }
@@ -15456,9 +15117,9 @@
    "n": 44,
    "doc": -17,
    "dinh": 26.32,
-   "day": 23.48,
-   "giua": 24.86,
-   "vi_tri": 0.87,
+   "day": 23.74,
+   "giua": 25.0,
+   "vi_tri": 0.86,
    "cham_day": false,
    "thoat": false,
    "gia": 26.05,
@@ -15470,30 +15131,30 @@
     2,
     1
    ],
-   "n": 176,
-   "doc": -33,
-   "dinh": 17.27,
-   "day": 11.4,
-   "giua": 14.03,
-   "vi_tri": 0.81,
+   "n": 34,
+   "doc": -24,
+   "dinh": 15.02,
+   "day": 14.01,
+   "giua": 14.51,
+   "vi_tri": 1.8,
    "cham_day": false,
-   "thoat": false,
+   "thoat": true,
    "gia": 16.0,
    "kl_tb20": 483570.0
   },
   {
    "ma": "VCB",
    "cham": [
-    2,
+    3,
     1
    ],
-   "n": 60,
-   "doc": -16,
-   "dinh": 51.35,
-   "day": 47.29,
-   "giua": 49.28,
-   "vi_tri": 0.15,
-   "cham_day": true,
+   "n": 31,
+   "doc": -17,
+   "dinh": 48.52,
+   "day": 44.92,
+   "giua": 46.69,
+   "vi_tri": 0.78,
+   "cham_day": false,
    "thoat": false,
    "gia": 48.0,
    "kl_tb20": 4045705.0,
@@ -15505,8 +15166,8 @@
     "n": 226,
     "doc": -29,
     "dinh": 55.76,
-    "day": 42.59,
-    "giua": 48.73,
+    "day": 42.63,
+    "giua": 48.75,
     "vi_tri": 0.44,
     "cham_day": false,
     "thoat": false
@@ -15521,8 +15182,8 @@
    "n": 113,
    "doc": -23,
    "dinh": 14.82,
-   "day": 11.75,
-   "giua": 13.19,
+   "day": 11.76,
+   "giua": 13.2,
    "vi_tri": 0.62,
    "cham_day": false,
    "thoat": false,
@@ -15530,15 +15191,15 @@
    "kl_tb20": 2438200.0,
    "nho": {
     "cham": [
-     5,
-     1
+     4,
+     2
     ],
     "n": 290,
     "doc": -37,
     "dinh": 16.11,
-    "day": 11.51,
-    "giua": 13.62,
-    "vi_tri": 0.49,
+    "day": 11.96,
+    "giua": 13.88,
+    "vi_tri": 0.43,
     "cham_day": false,
     "thoat": false
    }
@@ -15547,29 +15208,29 @@
    "ma": "VCI",
    "cham": [
     2,
-    2
+    1
    ],
    "n": 72,
    "doc": -17,
    "dinh": 19.3,
-   "day": 16.08,
-   "giua": 17.61,
-   "vi_tri": 0.45,
+   "day": 16.41,
+   "giua": 17.8,
+   "vi_tri": 0.38,
    "cham_day": false,
    "thoat": false,
    "gia": 17.5,
    "kl_tb20": 6820285.0,
    "nho": {
     "cham": [
-     3,
-     3
+     5,
+     4
     ],
-    "n": 290,
-    "doc": -26,
-    "dinh": 24.37,
-    "day": 16.48,
-    "giua": 20.04,
-    "vi_tri": 0.15,
+    "n": 195,
+    "doc": -37,
+    "dinh": 19.6,
+    "day": 15.81,
+    "giua": 17.6,
+    "vi_tri": 0.46,
     "cham_day": false,
     "thoat": false
    }
@@ -15577,30 +15238,30 @@
   {
    "ma": "VCK",
    "cham": [
-    3,
-    3
+    2,
+    2
    ],
-   "n": 89,
-   "doc": -17,
-   "dinh": 26.28,
-   "day": 23.78,
-   "giua": 25.0,
-   "vi_tri": 0.48,
+   "n": 59,
+   "doc": -12,
+   "dinh": 26.19,
+   "day": 23.77,
+   "giua": 24.95,
+   "vi_tri": 0.5,
    "cham_day": false,
    "thoat": false,
    "gia": 25.0,
    "kl_tb20": 2112160.0,
-   "ngan": {
+   "nho": {
     "cham": [
      2,
-     2
+     3
     ],
-    "n": 59,
-    "doc": -12,
-    "dinh": 26.19,
-    "day": 23.77,
-    "giua": 24.95,
-    "vi_tri": 0.5,
+    "n": 124,
+    "doc": -20,
+    "dinh": 27.94,
+    "day": 23.88,
+    "giua": 25.83,
+    "vi_tri": 0.28,
     "cham_day": false,
     "thoat": false
    }
@@ -15609,14 +15270,14 @@
    "ma": "VEA",
    "cham": [
     2,
-    1
+    2
    ],
    "n": 224,
    "doc": -10,
    "dinh": 33.51,
-   "day": 24.39,
-   "giua": 28.59,
-   "vi_tri": 0.72,
+   "day": 25.69,
+   "giua": 29.34,
+   "vi_tri": 0.67,
    "cham_day": false,
    "thoat": false,
    "gia": 30.7,
@@ -15626,14 +15287,14 @@
    "ma": "VFS",
    "cham": [
     4,
-    3
+    4
    ],
    "n": 70,
    "doc": -15,
    "dinh": 9.3,
-   "day": 8.41,
-   "giua": 8.84,
-   "vi_tri": 0.65,
+   "day": 8.45,
+   "giua": 8.87,
+   "vi_tri": 0.63,
    "cham_day": false,
    "thoat": false,
    "gia": 9.0,
@@ -15646,9 +15307,9 @@
     "n": 300,
     "doc": -45,
     "dinh": 9.49,
-    "day": 7.42,
-    "giua": 8.39,
-    "vi_tri": 0.78,
+    "day": 7.49,
+    "giua": 8.43,
+    "vi_tri": 0.77,
     "cham_day": false,
     "thoat": false
    }
@@ -15656,15 +15317,15 @@
   {
    "ma": "VGC",
    "cham": [
-    2,
-    1
+    3,
+    6
    ],
    "n": 198,
    "doc": -11,
    "dinh": 45.05,
-   "day": 32.09,
-   "giua": 38.02,
-   "vi_tri": 0.58,
+   "day": 35.36,
+   "giua": 39.91,
+   "vi_tri": 0.41,
    "cham_day": false,
    "thoat": false,
    "gia": 39.05,
@@ -15673,46 +15334,32 @@
   {
    "ma": "VGI",
    "cham": [
-    4,
-    1
+    3,
+    3
    ],
-   "n": 86,
-   "doc": -15,
-   "dinh": 74.92,
-   "day": 62.0,
-   "giua": 68.16,
-   "vi_tri": 0.71,
+   "n": 56,
+   "doc": -18,
+   "dinh": 70.18,
+   "day": 65.14,
+   "giua": 67.61,
+   "vi_tri": 1.11,
    "cham_day": false,
-   "thoat": false,
+   "thoat": true,
    "gia": 71.0,
    "kl_tb20": 221290.0,
    "nho": {
     "cham": [
      6,
-     1
+     2
     ],
-    "n": 200,
-    "doc": -29,
-    "dinh": 77.89,
-    "day": 55.41,
-    "giua": 65.7,
-    "vi_tri": 0.72,
+    "n": 145,
+    "doc": -30,
+    "dinh": 73.82,
+    "day": 56.01,
+    "giua": 64.3,
+    "vi_tri": 0.85,
     "cham_day": false,
     "thoat": false
-   },
-   "ngan": {
-    "cham": [
-     3,
-     1
-    ],
-    "n": 56,
-    "doc": -18,
-    "dinh": 70.18,
-    "day": 62.66,
-    "giua": 66.31,
-    "vi_tri": 1.07,
-    "cham_day": false,
-    "thoat": true
    }
   },
   {
@@ -15724,8 +15371,8 @@
    "n": 118,
    "doc": -18,
    "dinh": 46.92,
-   "day": 41.17,
-   "giua": 43.95,
+   "day": 41.24,
+   "giua": 43.99,
    "vi_tri": 0.71,
    "cham_day": false,
    "thoat": false,
@@ -15733,15 +15380,15 @@
    "kl_tb20": 213000.0,
    "nho": {
     "cham": [
-     4,
-     2
+     2,
+     3
     ],
     "n": 212,
     "doc": -26,
     "dinh": 48.44,
-    "day": 39.24,
-    "giua": 43.6,
-    "vi_tri": 0.67,
+    "day": 40.24,
+    "giua": 44.15,
+    "vi_tri": 0.63,
     "cham_day": false,
     "thoat": false
    }
@@ -15750,15 +15397,15 @@
    "ma": "VHM",
    "cham": [
     2,
-    2
+    3
    ],
    "n": 60,
    "doc": -18,
    "dinh": 59.51,
-   "day": 50.65,
-   "giua": 54.9,
-   "vi_tri": 0.48,
-   "cham_day": false,
+   "day": 54.13,
+   "giua": 56.76,
+   "vi_tri": 0.11,
+   "cham_day": true,
    "thoat": false,
    "gia": 54.9,
    "kl_tb20": 6498355.0
@@ -15772,7 +15419,7 @@
    "n": 228,
    "doc": -11,
    "dinh": 14.5,
-   "day": 12.23,
+   "day": 12.24,
    "giua": 13.32,
    "vi_tri": 0.26,
    "cham_day": false,
@@ -15784,29 +15431,29 @@
    "ma": "VIX",
    "cham": [
     2,
-    1
+    2
    ],
    "n": 73,
    "doc": -18,
    "dinh": 12.0,
-   "day": 9.73,
-   "giua": 10.8,
-   "vi_tri": 0.91,
+   "day": 10.37,
+   "giua": 11.16,
+   "vi_tri": 0.87,
    "cham_day": false,
    "thoat": false,
    "gia": 11.8,
    "kl_tb20": 26977820.0,
    "nho": {
     "cham": [
-     3,
-     1
+     5,
+     3
     ],
     "n": 151,
     "doc": -37,
     "dinh": 11.97,
-    "day": 8.25,
-    "giua": 9.94,
-    "vi_tri": 0.95,
+    "day": 9.6,
+    "giua": 10.72,
+    "vi_tri": 0.92,
     "cham_day": false,
     "thoat": false
    }
@@ -15815,29 +15462,29 @@
    "ma": "VND",
    "cham": [
     2,
-    1
+    2
    ],
    "n": 85,
    "doc": -18,
    "dinh": 14.25,
-   "day": 11.35,
-   "giua": 12.72,
-   "vi_tri": 0.69,
+   "day": 11.97,
+   "giua": 13.06,
+   "vi_tri": 0.59,
    "cham_day": false,
    "thoat": false,
    "gia": 13.3,
    "kl_tb20": 9078480.0,
    "nho": {
     "cham": [
-     3,
-     1
+     2,
+     4
     ],
     "n": 294,
     "doc": -36,
     "dinh": 15.39,
-    "day": 10.55,
-    "giua": 12.74,
-    "vi_tri": 0.61,
+    "day": 11.62,
+    "giua": 13.38,
+    "vi_tri": 0.47,
     "cham_day": false,
     "thoat": false
    }
@@ -15846,14 +15493,14 @@
    "ma": "VNM",
    "cham": [
     3,
-    3
+    2
    ],
-   "n": 76,
-   "doc": -15,
-   "dinh": 52.24,
-   "day": 48.79,
-   "giua": 50.48,
-   "vi_tri": 1.59,
+   "n": 59,
+   "doc": -10,
+   "dinh": 52.96,
+   "day": 50.19,
+   "giua": 51.56,
+   "vi_tri": 1.5,
    "cham_day": false,
    "thoat": true,
    "gia": 54.5,
@@ -15861,30 +15508,16 @@
    "nho": {
     "cham": [
      6,
-     1
+     2
     ],
     "n": 222,
     "doc": -21,
     "dinh": 55.39,
-    "day": 43.94,
-    "giua": 49.33,
-    "vi_tri": 0.93,
+    "day": 45.25,
+    "giua": 50.06,
+    "vi_tri": 0.91,
     "cham_day": false,
     "thoat": false
-   },
-   "ngan": {
-    "cham": [
-     3,
-     1
-    ],
-    "n": 59,
-    "doc": -10,
-    "dinh": 52.96,
-    "day": 49.3,
-    "giua": 51.1,
-    "vi_tri": 1.38,
-    "cham_day": false,
-    "thoat": true
    }
   },
   {
@@ -15896,8 +15529,8 @@
    "n": 44,
    "doc": -19,
    "dinh": 20.21,
-   "day": 18.5,
-   "giua": 19.34,
+   "day": 18.54,
+   "giua": 19.36,
    "vi_tri": 0.71,
    "cham_day": false,
    "thoat": false,
@@ -15910,12 +15543,12 @@
     2,
     3
    ],
-   "n": 114,
-   "doc": -19,
-   "dinh": 16.19,
-   "day": 13.76,
-   "giua": 14.93,
-   "vi_tri": 0.09,
+   "n": 55,
+   "doc": -14,
+   "dinh": 15.41,
+   "day": 14.07,
+   "giua": 14.72,
+   "vi_tri": -0.09,
    "cham_day": true,
    "thoat": false,
    "gia": 14.0,
@@ -15923,28 +15556,14 @@
    "nho": {
     "cham": [
      5,
-     2
+     3
     ],
     "n": 197,
     "doc": -32,
     "dinh": 16.08,
-    "day": 13.01,
-    "giua": 14.46,
-    "vi_tri": 0.34,
-    "cham_day": false,
-    "thoat": false
-   },
-   "ngan": {
-    "cham": [
-     2,
-     1
-    ],
-    "n": 55,
-    "doc": -14,
-    "dinh": 15.41,
-    "day": 13.4,
-    "giua": 14.37,
-    "vi_tri": 0.29,
+    "day": 13.27,
+    "giua": 14.61,
+    "vi_tri": 0.27,
     "cham_day": false,
     "thoat": false
    }
@@ -15953,29 +15572,29 @@
    "ma": "VRE",
    "cham": [
     4,
-    1
+    2
    ],
    "n": 69,
    "doc": -16,
    "dinh": 23.57,
-   "day": 20.01,
-   "giua": 21.72,
-   "vi_tri": 0.8,
+   "day": 20.99,
+   "giua": 22.24,
+   "vi_tri": 0.71,
    "cham_day": false,
    "thoat": false,
    "gia": 22.85,
    "kl_tb20": 3265500.0,
    "nho": {
     "cham": [
-     3,
-     1
+     4,
+     2
     ],
     "n": 153,
     "doc": -35,
     "dinh": 23.4,
-    "day": 15.93,
-    "giua": 19.31,
-    "vi_tri": 0.93,
+    "day": 18.67,
+    "giua": 20.9,
+    "vi_tri": 0.88,
     "cham_day": false,
     "thoat": false
    }
@@ -15984,114 +15603,100 @@
    "ma": "VSC",
    "cham": [
     2,
-    1
+    2
    ],
-   "n": 76,
-   "doc": -15,
-   "dinh": 13.46,
-   "day": 10.7,
-   "giua": 12.0,
-   "vi_tri": 0.53,
+   "n": 35,
+   "doc": -24,
+   "dinh": 11.73,
+   "day": 10.95,
+   "giua": 11.33,
+   "vi_tri": 1.34,
    "cham_day": false,
-   "thoat": false,
+   "thoat": true,
    "gia": 12.1,
    "kl_tb20": 5139385.0,
    "nho": {
     "cham": [
-     3,
-     1
+     2,
+     2
     ],
-    "n": 150,
-    "doc": -39,
-    "dinh": 13.79,
-    "day": 9.03,
-    "giua": 11.16,
-    "vi_tri": 0.68,
+    "n": 120,
+    "doc": -33,
+    "dinh": 13.09,
+    "day": 9.86,
+    "giua": 11.36,
+    "vi_tri": 0.71,
     "cham_day": false,
     "thoat": false
-   },
-   "ngan": {
-    "cham": [
-     2,
-     1
-    ],
-    "n": 35,
-    "doc": -24,
-    "dinh": 11.73,
-    "day": 10.08,
-    "giua": 10.87,
-    "vi_tri": 1.15,
-    "cham_day": false,
-    "thoat": true
    }
   },
   {
    "ma": "VTP",
    "cham": [
-    4,
-    2
+    2,
+    1
    ],
-   "n": 78,
-   "doc": -24,
-   "dinh": 43.9,
-   "day": 37.61,
-   "giua": 40.63,
-   "vi_tri": 0.77,
+   "n": 36,
+   "doc": -11,
+   "dinh": 43.68,
+   "day": 39.08,
+   "giua": 41.32,
+   "vi_tri": 0.73,
    "cham_day": false,
    "thoat": false,
    "gia": 42.5,
    "kl_tb20": 522055.0,
    "nho": {
     "cham": [
-     3,
+     5,
      3
     ],
-    "n": 225,
-    "doc": -41,
-    "dinh": 48.26,
-    "day": 33.5,
-    "giua": 40.21,
-    "vi_tri": 0.65,
+    "n": 200,
+    "doc": -25,
+    "dinh": 51.07,
+    "day": 38.68,
+    "giua": 44.44,
+    "vi_tri": 0.33,
     "cham_day": false,
     "thoat": false
-   },
-   "ngan": {
-    "cham": [
-     3,
-     1
-    ],
-    "n": 51,
-    "doc": -25,
-    "dinh": 41.41,
-    "day": 35.74,
-    "giua": 38.47,
-    "vi_tri": 1.14,
-    "cham_day": false,
-    "thoat": true
    }
   },
   {
    "ma": "VVS",
    "cham": [
-    2,
+    1,
     2
    ],
-   "n": 90,
-   "doc": -38,
-   "dinh": 67.59,
-   "day": 49.03,
-   "giua": 57.57,
-   "vi_tri": 0.39,
+   "n": 38,
+   "doc": -43,
+   "dinh": 51.11,
+   "day": 44.2,
+   "giua": 47.53,
+   "vi_tri": 1.52,
    "cham_day": false,
-   "thoat": false,
+   "thoat": true,
    "gia": 55.9,
-   "kl_tb20": 187425.0
+   "kl_tb20": 187425.0,
+   "nho": {
+    "cham": [
+     2,
+     4
+    ],
+    "n": 90,
+    "doc": -38,
+    "dinh": 67.59,
+    "day": 57.2,
+    "giua": 62.18,
+    "vi_tri": -0.17,
+    "cham_day": true,
+    "thoat": false
+   }
   }
  ],
  "dxy": {
-  "gia": 105.49,
+  "gia": 105.57,
   "m50": 103.05,
-  "ch20": 2.0,
+  "ch20": 2.1,
   "tt": "TĂNG"
  },
  "nen_dai": [
