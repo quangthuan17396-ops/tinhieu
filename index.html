@@ -288,6 +288,14 @@ function tinNho(){
   if(ra.length) dong.push(`<div class="r"><span class="lb">📡 Radar (${ra.length})</span><span class="chips">${ra.slice(0,8).map(x=>chip(x.ma)).join('')}${ra.length>8?`<span class="mut" style="font-size:12px">+${ra.length-8}</span>`:''}</span><button class="ct" data-k="radar">${mo.radar?'Thu gọn ▴':'Chi tiết ▾'}</button></div>`);
   if(nt.length) dong.push(`<div class="r"><span class="lb">⭐ Nền tảng tốt (${nt.length})</span><span class="chips">${nt.slice(0,8).map(x=>chip(x.ma,x.diem+'/'+x.toi_da)).join('')}${nt.length>8?`<span class="mut" style="font-size:12px">+${nt.length-8}</span>`:''}</span><button class="ct" data-k="nt">${mo.nt?'Thu gọn ▴':'Chi tiết ▾'}</button></div>`);
   if(sl.length) dong.push(`<div class="r"><span class="lb">🔭 Sắp test kiểu Luk (${sl.length})</span><span class="chips">${sl.slice(0,10).map(x=>`<span class="chip" data-ma="${x.ma}" title="Sát ${x.vung} (${(x.cach*100).toFixed(1)}%) · lùi từ đỉnh ${f2(x.dinh)} sau sóng +${Math.round(x.song*100)}% · KL lùi ${Math.round(x.kl_lui*100)}% TB${x.nganh?' · '+x.nganh:''} – theo dõi, chưa phải điểm mua">${x.doc_manh?'⚡':''}${x.vua?'👑':''}${x.ma}</span>`).join('')}</span></div>`);
+  const kg=D.kenh_giam||[];
+  if(kg.length){                                   // 📉 kênh giảm chéo (14/12: chỉ xem trên web, không gửi Telegram)
+    const kc=(x)=>`<span class="chip" data-ma="${x.ma}" title="Kênh ${x.n} phiên, dốc ${x.doc}% · đáy ${f2(x.day)} · giữa ${f2(x.giua)} · đỉnh ${f2(x.dinh)} (mức phiên tới)">${x.ma} <span class="mut" style="font-size:11px">${f2(x.day)}–${f2(x.dinh)}</span></span>`;
+    const th=kg.filter(x=>x.thoat||(x.nho&&x.nho.thoat)), dy=kg.filter(x=>!x.thoat&&x.vi_tri<=0.25).sort((p,q)=>p.vi_tri-q.vi_tri), dn=kg.filter(x=>!x.thoat&&x.vi_tri>=0.8).sort((p,q)=>q.vi_tri-p.vi_tri);
+    if(th.length) dong.push(`<div class="r"><span class="lb">🚪 Thoát kênh giảm chéo (${th.length})</span><span class="chips">${th.map(kc).join('')}</span></div>`);
+    if(dy.length) dong.push(`<div class="r"><span class="lb">📉 Sát ĐÁY kênh (${dy.length})</span><span class="chips">${dy.map(kc).join('')}</span></div>`);
+    if(dn.length) dong.push(`<div class="r"><span class="lb">📈 Sát ĐỈNH kênh – không đuổi (${dn.length})</span><span class="chips">${dn.map(kc).join('')}</span></div>`);
+  }
   $('tinBox').hidden=!dong.length; $('tinDs').innerHTML=dong.join('');
   $('secBox').hidden=!(mo.sec&&ng.length); $('sieuBox').hidden=!(mo.sieu&&si.length); $('radarBox').hidden=!(mo.radar&&ra.length); $('ntBox').hidden=!(mo.nt&&nt.length);
 }
